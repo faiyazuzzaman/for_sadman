@@ -1,0 +1,926 @@
+ehr_patient_id	first_name	last_name	dob	allergen_name	allergen_category	specific_allergy_type	criticality_level	allergy_status	severity_level	reaction_description	last_occurrence_date	source_verifier	allergy_verification_date	most_recent_appointment
+18111	Rolando	Aballi	1971-10-26 00:00:00	Tetracycline	Other	Allergy		Active				No Log Entry		2025-09-25 00:00:00
+12562	Suzette	Abed	1980-03-17 00:00:00	anaphylaxis	Other	Allergy	High	Active				Paola  Blanco	2023-01-11 00:00:00	2024-11-19 00:00:00
+16874	Moniphia	Abel	1987-02-04 00:00:00	Flagyl	Other			Active				No Log Entry		2026-07-22 00:00:00
+16874	Moniphia	Abel	1987-02-04 00:00:00	Ketorolac	Other			Active				No Log Entry		2026-07-22 00:00:00
+15976	Yazmin	Abrajim	1972-07-16 00:00:00	rash	Other	Allergy	High	Active				No Log Entry		2023-10-16 00:00:00
+14778	JOANDY	ACANDA	1987-04-22 00:00:00	Penicillin	Other			Active				Diana  Gonzalez	2022-11-11 00:00:00	2024-04-30 00:00:00
+10667	Gerardo	Acosta	1952-04-05 00:00:00	Iodine	Other			Active				No Log Entry		2026-05-28 00:00:00
+13793	Jorge	Acosta Ordonez	1961-02-24 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-01-31 00:00:00
+14527	James	Adderley	1954-10-25 00:00:00	hives	Other			Active				Nancy  Ruiz	2024-02-02 00:00:00	2026-01-07 00:00:00
+17091	Alexandra	Aguilar	1995-08-30 00:00:00	Vancomycin	Other	Allergy		Active				No Log Entry		2026-08-05 00:00:00
+16144	Yadira	Alba	1971-12-27 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2025-04-29 00:00:00
+14721	Yolexis	Alba	1970-08-30 00:00:00	Erythromycin	Other			Active				No Log Entry		2026-08-06 00:00:00
+14721	Yolexis	Alba	1970-08-30 00:00:00	Penicillin	Other			Active				No Log Entry		2026-08-06 00:00:00
+18695	Regla	Albuquerque	1966-09-08 00:00:00	busPIRone	Other			Active				No Log Entry		2026-07-21 00:00:00
+18695	Regla	Albuquerque	1966-09-08 00:00:00	prednisoLONE	Other			Active				No Log Entry		2026-07-21 00:00:00
+15357	Hazel	Alfaro	1969-08-04 00:00:00	anaphylaxis	Other	Allergy	High	Active				Maria  Castro	2023-01-26 00:00:00	2025-02-28 00:00:00
+13195	ANA	ALFONSO	1949-06-27 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-06-19 00:00:00
+17178	Milagros Mercedes	Alfonso Amaro	1958-10-31 00:00:00	Latex	Other			Active				No Log Entry		2024-11-08 00:00:00
+16848	EMAN	ALHAJQASEM	1986-07-18 00:00:00	Sulfur	Other			Active				No Log Entry		2024-05-17 00:00:00
+13788	Yolanda	Allen	1966-03-15 00:00:00	Keflex	Other			Active				No Log Entry		2026-07-16 00:00:00
+13788	Yolanda	Allen	1966-03-15 00:00:00	Latex	Other			Active				No Log Entry		2026-07-16 00:00:00
+18288	Claribel	Alonso Medina	1961-04-15 00:00:00	Amoxicillin	Other			Active				No Log Entry		2026-07-23 00:00:00
+18288	Claribel	Alonso Medina	1961-04-15 00:00:00	Cephalexin	Other	Allergy		Active				No Log Entry		2026-07-23 00:00:00
+18613	Ericka	Alvarez	1978-07-04 00:00:00	Aspirin	Other			Active				No Log Entry		2026-08-11 00:00:00
+17092	Hubert	Alvarez	1970-10-17 00:00:00	Aspirin	Other			Active				No Log Entry		2024-09-27 00:00:00
+17092	Hubert	Alvarez	1970-10-17 00:00:00	Sulfa Antibiotics	Other			Active				No Log Entry		2024-09-27 00:00:00
+14591	Jacqueline	Alvarez	1968-11-04 00:00:00	anaphylaxis	Other	Allergy	High	Active				Jarelys  Hernandez	2023-02-17 00:00:00	2026-08-19 00:00:00
+14213	Leonor	Alvarez	1962-02-25 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2025-11-10 00:00:00
+17184	MARITZA	ALVAREZ	1951-11-17 00:00:00	Aspirin	Other	Allergy		Active				No Log Entry		2024-10-02 00:00:00
+17184	MARITZA	ALVAREZ	1951-11-17 00:00:00	Cortisone	Other	Allergy		Active				No Log Entry		2024-10-02 00:00:00
+17810	Nancy	Alvarez	1983-10-19 00:00:00	Morphine	Other			Active				Darlene  Santana	2025-10-07 00:00:00	2025-10-29 00:00:00
+10975	Odalys	Alvarez	1973-11-07 00:00:00	Penicillin G Sodium	Other			Active				Liliam  Martinez	2020-02-05 00:00:00	2025-06-30 00:00:00
+13270	Zenaida	Alvarez	1956-04-30 00:00:00	Penicillin	Other			Active				Yacheldy  Capon	2022-12-07 00:00:00	2026-07-20 00:00:00
+18355	Dora	Alvarez Gonzalez	1951-12-06 00:00:00	penicillAMINE	Other			Active				No Log Entry		2026-07-16 00:00:00
+18355	Dora	Alvarez Gonzalez	1951-12-06 00:00:00	Thimerosal	Other			Active				No Log Entry		2026-07-16 00:00:00
+13720	Esther	Amaro Rosales	1957-11-26 00:00:00	anaphylaxis	Other	Contraindication	High	Active				No Log Entry		2023-03-03 00:00:00
+15766	Anna	Ambrose	1973-04-02 00:00:00	anaphylaxis	Other	Allergy	High	Active				MELISSA  DOMINGUEZ	2024-10-09 00:00:00	2026-07-22 00:00:00
+14578	Loretha	Ambrose	1965-02-18 00:00:00	Iodine	Other			Active				Erlix  Cepero	2023-12-11 00:00:00	2026-05-14 00:00:00
+14578	Loretha	Ambrose	1965-02-18 00:00:00	Penicillin G Proc & Benzathine	Other			Active				Erlix  Cepero	2023-12-11 00:00:00	2026-05-14 00:00:00
+9507	Virginia	Anderson	1949-01-18 00:00:00	Amoxicillin	Other	Allergy		Active				Mirielle  Fernandez	2019-03-02 00:00:00	2024-12-18 00:00:00
+9507	Virginia	Anderson	1949-01-18 00:00:00	Duloxetine HCl	Other	Allergy		Active				Mirielle  Fernandez	2019-03-02 00:00:00	2024-12-18 00:00:00
+9507	Virginia	Anderson	1949-01-18 00:00:00	Lidocaine	Other			Active				Mirielle  Fernandez	2019-03-02 00:00:00	2024-12-18 00:00:00
+15882	Rochelle	Andrews	1962-09-03 00:00:00	Iodine	Other			Active				No Log Entry		2023-11-08 00:00:00
+15882	Rochelle	Andrews	1962-09-03 00:00:00	Metoclopramide HCl	Other			Active				No Log Entry		2023-11-08 00:00:00
+15882	Rochelle	Andrews	1962-09-03 00:00:00	Morphine Sulfate	Other			Active				No Log Entry		2023-11-08 00:00:00
+15882	Rochelle	Andrews	1962-09-03 00:00:00	oxyCODONE HCl	Other			Active				No Log Entry		2023-11-08 00:00:00
+15882	Rochelle	Andrews	1962-09-03 00:00:00	Reglan	Other			Active				No Log Entry		2023-11-08 00:00:00
+15882	Rochelle	Andrews	1962-09-03 00:00:00	Vicodin	Other			Active				No Log Entry		2023-11-08 00:00:00
+15882	Rochelle	Andrews	1962-09-03 00:00:00	Zofran	Other			Active				No Log Entry		2023-11-08 00:00:00
+16638	Ximena	Aparicio	1967-11-02 00:00:00	Morphine	Other			Active				No Log Entry		2024-05-08 00:00:00
+16638	Ximena	Aparicio	1967-11-02 00:00:00	Percocet	Other			Active				No Log Entry		2024-05-08 00:00:00
+15474	Nayda	Arcos Rodriguez	1948-04-10 00:00:00	Penicillin	Other			Active				No Log Entry		2023-05-19 00:00:00
+16827	Irma	Arcos Torrecilla	1955-10-14 00:00:00	Cilostazol	Other			Active				Juan  Restrepo	2024-10-28 00:00:00	2025-02-25 00:00:00
+16827	Irma	Arcos Torrecilla	1955-10-14 00:00:00	Indomethacin	Other			Active				Juan  Restrepo	2024-10-28 00:00:00	2025-02-25 00:00:00
+16827	Irma	Arcos Torrecilla	1955-10-14 00:00:00	Penicillin	Other			Active				Juan  Restrepo	2024-10-28 00:00:00	2025-02-25 00:00:00
+13318	Irma	Arias	1972-03-25 00:00:00	Penicillin	Other			Active				No Log Entry		2026-02-23 00:00:00
+13318	Irma	Arias	1972-03-25 00:00:00	Sulfa Antibiotics	Other			Active				No Log Entry		2026-02-23 00:00:00
+14966	Magali	Armenteros	1963-09-26 00:00:00	Morphine Sulfate	Other			Active				No Log Entry		2025-05-13 00:00:00
+14966	Magali	Armenteros	1963-09-26 00:00:00	Penicillin	Other			Active				No Log Entry		2025-05-13 00:00:00
+14966	Magali	Armenteros	1963-09-26 00:00:00	Sulfa Antibiotics	Other			Active				No Log Entry		2025-05-13 00:00:00
+17363	JORGE	ARTEAGA	1972-06-19 00:00:00	Percocet	Other	Allergy		Active				No Log Entry		2025-06-13 00:00:00
+17899	Enner	Artiles	1988-07-17 00:00:00	penicillAMINE	Other			Active				No Log Entry		2026-07-16 00:00:00
+12313	Jesus	Attara	1943-11-29 00:00:00	anaphylaxis	Other	Allergy	High	Active				Yacheldy  Capon	2023-09-11 00:00:00	2025-07-16 00:00:00
+15393	Norma	Avelino	1972-10-26 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-02-24 00:00:00
+9784	Irma	Ayala	1939-05-23 00:00:00	Iodine	Other			Active				Yesika  Villafana	2021-11-22 00:00:00	2023-05-10 00:00:00
+9784	Irma	Ayala	1939-05-23 00:00:00	anaphylaxis	Other	Allergy	High	Active				Yesika  Villafana	2021-11-22 00:00:00	2023-05-10 00:00:00
+14483	Rolando	Baez Castillo	1992-01-19 00:00:00	anaphylaxis	Other	Allergy	High	Active				Samantha  Arrazacaeta	2023-06-26 00:00:00	2024-05-01 00:00:00
+17897	Lashonda	Bailey	1983-12-16 00:00:00	Cortisone	Other			Active				Felix M Ramirez	2026-05-14 00:00:00	2026-07-20 00:00:00
+10072	Jacqueline	Baker	1964-08-23 00:00:00	hives	Other	Allergy	High	Active				Munoz  Geralizze	2019-12-10 00:00:00	2026-08-05 00:00:00
+11464	Nakia	Baker	1975-01-08 00:00:00	Valium	Other			Active				No Log Entry		2025-12-18 00:00:00
+13013	Shannon	Baratz	1975-12-15 00:00:00	Penicillin	Other			Active				Alejandra  Shotts	2026-03-27 00:00:00	2026-08-06 00:00:00
+13013	Shannon	Baratz	1975-12-15 00:00:00	traMADol HCl	Other			Active				Alejandra  Shotts	2026-03-27 00:00:00	2026-08-06 00:00:00
+18341	Yuliet	Barban Marquez	1978-02-19 00:00:00	Sulfa Antibiotics	Other			Active				No Log Entry		2025-12-09 00:00:00
+18573	Maria	Barbier	1967-09-17 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2026-07-22 00:00:00
+10773	Samona	Bargman	1972-02-17 00:00:00	anaphylaxis	Other	Allergy	High	Active				Karla  Redondo	2025-04-22 00:00:00	2026-07-16 00:00:00
+16445	Esther	Barrera	1944-05-29 00:00:00	Codeine	Other	Allergy		Active				No Log Entry		2024-02-14 00:00:00
+13225	Michael	Barvinchak	1954-12-20 00:00:00	hives	Other			Active				No Log Entry		2026-07-31 00:00:00
+18145	Rosalina	Basail Sousa	1937-08-13 00:00:00	penicillAMINE	Other			Active				No Log Entry		2025-10-15 00:00:00
+18145	Rosalina	Basail Sousa	1937-08-13 00:00:00	Sulfacet-R	Other			Active				No Log Entry		2025-10-15 00:00:00
+10945	Debra	Basterrechea	1964-03-12 00:00:00	Lisinopril	Other			Active				Kianfa  Martinez  LU	2021-02-22 00:00:00	2026-02-26 00:00:00
+16125	Maritza	Batista	1963-09-28 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-08-23 00:00:00
+12767	Jean	Beals	1955-02-22 00:00:00	Sulfa Antibiotics	Other			Active				No Log Entry		2026-07-22 00:00:00
+12767	Jean	Beals	1955-02-22 00:00:00	Xarelto	Other			Active				No Log Entry		2026-07-22 00:00:00
+17574	Diana	Bean	1958-12-31 00:00:00	Latex	Other			Active				No Log Entry		2026-07-13 00:00:00
+12681	Latoya	Beckford	1976-08-25 00:00:00	stomach upset	Other	Contraindication	High	Active				No Log Entry		2023-08-23 00:00:00
+17377	Timothy	Beech	1956-11-15 00:00:00	Medrol	Other			Active				No Log Entry		2026-08-03 00:00:00
+17377	Timothy	Beech	1956-11-15 00:00:00	Penicillin	Other			Active				No Log Entry		2026-08-03 00:00:00
+9729	Reginald	Bellamy	1981-04-23 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2025-07-18 00:00:00
+15438	Audrey	Bello	1956-07-25 00:00:00	Aspirin	Other			Active				No Log Entry		2023-01-24 00:00:00
+16284	Mario	Beltran Zamora	1957-09-12 00:00:00	Tetanus Immune Globulin	Other			Active				No Log Entry		2024-09-06 00:00:00
+10520	Theresa	Bergen	1979-09-08 00:00:00	shellfish	Other			Active				No Log Entry		2023-10-13 00:00:00
+18483	Kanilyn	Bermudez	1974-03-21 00:00:00	Ibuprofen	Other			Active				No Log Entry		2026-06-18 00:00:00
+16626	YOKASTA	BERROA	1981-04-28 00:00:00	Advil	Other			Active				Gabriella  Vasquez	2024-02-27 00:00:00	2024-05-15 00:00:00
+16626	YOKASTA	BERROA	1981-04-28 00:00:00	Alka-Seltzer	Other			Active				Gabriella  Vasquez	2024-02-27 00:00:00	2024-05-15 00:00:00
+16626	YOKASTA	BERROA	1981-04-28 00:00:00	Morphine Sulfate	Other			Active				Gabriella  Vasquez	2024-02-27 00:00:00	2024-05-15 00:00:00
+16626	YOKASTA	BERROA	1981-04-28 00:00:00	Tussin	Other			Active				Gabriella  Vasquez	2024-02-27 00:00:00	2024-05-15 00:00:00
+12721	James	Bethel	1964-10-12 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-08-14 00:00:00
+15774	Richard	Bilton	1956-03-28 00:00:00	hives	Other	Side Effects	High	Active				No Log Entry		2026-07-31 00:00:00
+10457	Carla	Blancaneaux	1968-03-04 00:00:00	hives	Other	Allergy	High	Active				Liliam  Martinez	2020-02-05 00:00:00	2026-07-22 00:00:00
+16798	Marta	Blanch	1951-12-18 00:00:00	Albuterol	Other			Active				No Log Entry		2025-11-05 00:00:00
+16798	Marta	Blanch	1951-12-18 00:00:00	Ampicillin	Other			Active				No Log Entry		2025-11-05 00:00:00
+16798	Marta	Blanch	1951-12-18 00:00:00	Mustard	Other			Active				No Log Entry		2025-11-05 00:00:00
+16690	Caridad	Blanco	1949-11-17 00:00:00	Quinolones	Other			Active				No Log Entry		2024-04-24 00:00:00
+17722	Mary	Blanco	1971-07-20 00:00:00	Ephedrine	Other	Allergy		Active				No Log Entry		2026-07-22 00:00:00
+17722	Mary	Blanco	1971-07-20 00:00:00	Iodine	Other	Allergy		Active				No Log Entry		2026-07-22 00:00:00
+17722	Mary	Blanco	1971-07-20 00:00:00	Motrin	Other	Allergy		Active				No Log Entry		2026-07-22 00:00:00
+17722	Mary	Blanco	1971-07-20 00:00:00	Tylenol	Other	Allergy		Active				No Log Entry		2026-07-22 00:00:00
+9721	Sandra	Bodden	1986-11-18 00:00:00	anaphylaxis	Other	Allergy	Low	Active				Felix M Ramirez	2021-02-03 00:00:00	2024-08-23 00:00:00
+15936	Sandy	Boisrond	1977-01-14 00:00:00	stomach upset	Other	Side Effects	High	Active				No Log Entry		2023-07-07 00:00:00
+12581	JULIA	BORGES	1949-10-01 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2025-03-04 00:00:00
+16244	TERESA	BOWENS	1973-10-15 00:00:00	Pork-derived Products	Other			Active				No Log Entry		2023-12-01 00:00:00
+16244	TERESA	BOWENS	1973-10-15 00:00:00	Shrimp Flavor	Other			Active				No Log Entry		2023-12-01 00:00:00
+18451	Jennifer	Boza	1988-12-17 00:00:00	penicillAMINE	Other			Active				No Log Entry		2026-01-16 00:00:00
+16718	Katrina	Brady	1985-09-14 00:00:00	Ibuprofen & Acetaminophen	Other			Active				Mayline  Santana	2024-05-22 00:00:00	2026-08-04 00:00:00
+14220	Fernando	Bravo	1935-08-04 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-11-27 00:00:00
+14220	Fernando	Bravo	1935-08-04 00:00:00	Anaphylaxis-Bakers Yeast	Other	Allergy	High	Active				No Log Entry		2024-11-27 00:00:00
+18162	Antuan	Briel	1989-05-26 00:00:00	Tetracycline	Other			Active				No Log Entry		2026-01-09 00:00:00
+17925	Olga	Broche	1965-09-18 00:00:00	Penicillamine	Other			Active				No Log Entry		2025-07-09 00:00:00
+18123	Nicole	Bronson	1973-04-11 00:00:00	Iodine	Other	Allergy		Active				No Log Entry		2026-06-29 00:00:00
+18123	Nicole	Bronson	1973-04-11 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2026-06-29 00:00:00
+16120	Adrian	Brown	1964-10-07 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-12-13 00:00:00
+10796	Shamika	Brown	1979-05-20 00:00:00	Percocet	Other			Active				No Log Entry		2023-12-12 00:00:00
+10796	Shamika	Brown	1979-05-20 00:00:00	Vicodin	Other			Active				No Log Entry		2023-12-12 00:00:00
+14514	Shavelle	Brown	1966-07-27 00:00:00	Penicillin	Other			Active				Yacheldy  Capon	2022-10-20 00:00:00	2023-12-20 00:00:00
+14811	Melissa	Bryant	1968-11-29 00:00:00	Sulfacetamide	Other			Active				Juan  Restrepo	2024-08-30 00:00:00	2025-03-17 00:00:00
+11170	Terri	Bryant	1974-06-15 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-10-17 00:00:00
+18337	Lloyd	Bryant Jr	1981-08-11 00:00:00	Levaquin	Other			Active				No Log Entry		2026-08-10 00:00:00
+18337	Lloyd	Bryant Jr	1981-08-11 00:00:00	Remicade	Other			Active				No Log Entry		2026-08-10 00:00:00
+9179	Julio	Burgos	1966-12-20 00:00:00	Morphine Sulfate	Other			Active				No Log Entry		2026-08-18 00:00:00
+16887	Janice	Burke	1957-08-26 00:00:00	Reglan	Other			Active				No Log Entry		2026-01-07 00:00:00
+17393	Vladimir	Cabeza	1963-02-23 00:00:00	Nitrofurazone	Other			Active				No Log Entry		2024-12-04 00:00:00
+17393	Vladimir	Cabeza	1963-02-23 00:00:00	Shrimp Flavor	Other			Active				No Log Entry		2024-12-04 00:00:00
+17597	Pedro	Cabreja	1950-06-29 00:00:00	Plavix	Other			Active				No Log Entry		2026-03-03 00:00:00
+17216	Irama	Cabrera	1965-10-28 00:00:00	Iodine	Other	Allergy		Active				No Log Entry		2026-01-13 00:00:00
+17216	Irama	Cabrera	1965-10-28 00:00:00	Latex	Other	Allergy		Active				No Log Entry		2026-01-13 00:00:00
+17216	Irama	Cabrera	1965-10-28 00:00:00	Morphine	Other	Allergy		Active				No Log Entry		2026-01-13 00:00:00
+17754	Damari	Calero Castellano	1972-01-02 00:00:00	Iodine	Other			Active				No Log Entry		2026-01-16 00:00:00
+14241	JOSE	CAMACH HERNANDEZ	1972-02-05 00:00:00	anaphylaxis	Other	Allergy	Low	Active				No Log Entry		2023-02-15 00:00:00
+16393	Veronica	Camacho Acosta	1968-03-12 00:00:00	Iodine	Other			Active				No Log Entry		2026-06-22 00:00:00
+15160	Maria	Camejo	1959-04-18 00:00:00	Iodine	Other	Allergy		Active				No Log Entry		2023-01-06 00:00:00
+18486	Maylen	Camejo	1971-10-26 00:00:00	oxyCODONE	Other			Active				No Log Entry		2026-04-09 00:00:00
+16110	Neisa	Candelario	1978-02-27 00:00:00	Penicillin	Other			Active				No Log Entry		2026-07-31 00:00:00
+15972	FLORALIA	CAPOTE	1953-08-21 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-07-19 00:00:00
+13399	Nelida	Caprile	1944-06-14 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-04-17 00:00:00
+15388	Noemi	Caraballo	1993-09-30 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-01-27 00:00:00
+18399	Armando Elias	Carbonell	1984-11-10 00:00:00	Penicillin	Other			Active				No Log Entry		2026-01-30 00:00:00
+18012	Yesenia	Carcache	1990-11-29 00:00:00	Seasonale	Other	Allergy		Active				No Log Entry		2025-12-10 00:00:00
+16051	MARIA	CARPIO	1977-05-31 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2025-04-16 00:00:00
+10396	Lazaro	Carrillo	1964-11-15 00:00:00	rash	Other	Allergy	High	Active				Mirielle  Fernandez	2019-05-29 00:00:00	2023-11-01 00:00:00
+13112	ALLISON	CARRINGTON	1969-03-25 00:00:00	anaphylaxis	Other	Allergy	High	Active				Odalys  Gonzalez	2023-11-20 00:00:00	2024-02-23 00:00:00
+13182	Loleta	Carswell	1959-05-24 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-08-05 00:00:00
+17498	Victor	Casado Sigler	1958-03-06 00:00:00	Iodine	Other			Active				No Log Entry		2026-08-05 00:00:00
+13966	Shisley	Castanedo Velo	1974-06-07 00:00:00	Ciprofloxacin HCl	Other			Active				No Log Entry		2026-07-30 00:00:00
+13035	Carlos	Castellon Delgado	1974-03-24 00:00:00	Tetracycline	Other			Active				No Log Entry		2026-11-19 00:00:00
+16187	Nelda	Castilla	1971-04-05 00:00:00	Chloramphenicol	Other			Active				No Log Entry		2023-09-13 00:00:00
+16317	Lenay	Castillo Hernandez	1977-02-25 00:00:00	Penicillin	Other			Active				No Log Entry		2023-11-16 00:00:00
+11606	Ilen	Castro	1970-08-21 00:00:00	dizziness	Other	Allergy		Active				No Log Entry		2023-08-11 00:00:00
+11606	Ilen	Castro	1970-08-21 00:00:00	hives	Other	Allergy		Active				No Log Entry		2023-08-11 00:00:00
+16260	Lourdes	Castro	1981-12-09 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-10-23 00:00:00
+16039	Sandra	Castro	1968-12-15 00:00:00	Amoxicillin	Other			Active				No Log Entry		2023-08-09 00:00:00
+16039	Sandra	Castro	1968-12-15 00:00:00	Erythromycin	Other			Active				No Log Entry		2023-08-09 00:00:00
+16039	Sandra	Castro	1968-12-15 00:00:00	Penicillin	Other			Active				No Log Entry		2023-08-09 00:00:00
+16039	Sandra	Castro	1968-12-15 00:00:00	Sulfacetamide	Other			Active				No Log Entry		2023-08-09 00:00:00
+16859	Marie Mical E	Celestin-Fabre	1981-04-25 00:00:00	Aspirin 81	Other			Active				No Log Entry		2024-05-31 00:00:00
+15175	Paulette	Cephas	1953-03-27 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-02-15 00:00:00
+18142	Marta	Chacon	1950-01-13 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2026-02-27 00:00:00
+16268	Jacquelyn	Charles	1953-11-29 00:00:00	anaphylaxis	Other	Allergy	High	Active				Madelaine  Diaz	2024-02-27 00:00:00	2024-05-22 00:00:00
+16268	Jacquelyn	Charles	1953-11-29 00:00:00	stomach upset	Other	Side Effects	High	Active				Madelaine  Diaz	2024-02-27 00:00:00	2024-05-22 00:00:00
+10107	Sonya	Chess	1969-10-04 00:00:00	Seasonale	Other	Allergy		Active				No Log Entry		2024-08-23 00:00:00
+15822	Sui Yan	Cheung	1983-07-29 00:00:00	anaphylaxis	Other			Active				No Log Entry		2023-12-19 00:00:00
+15892	Juana	Cienfuegos	1967-07-01 00:00:00	Iodine	Other			Active				No Log Entry		2023-07-14 00:00:00
+15892	Juana	Cienfuegos	1967-07-01 00:00:00	Penicillin	Other			Active				No Log Entry		2023-07-14 00:00:00
+15892	Juana	Cienfuegos	1967-07-01 00:00:00	Sulfacetamide	Other			Active				No Log Entry		2023-07-14 00:00:00
+17549	Melissa	Cintron-Munoz	1984-01-04 00:00:00	Amoxicillin	Other	Allergy		Active				No Log Entry		2025-01-31 00:00:00
+17549	Melissa	Cintron-Munoz	1984-01-04 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2025-01-31 00:00:00
+16710	Joseph	Ciolino	1951-12-01 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-03-20 00:00:00
+18607	Iris	Claudio	1981-12-09 00:00:00	Aspirin	Other	Allergy		Active				No Log Entry		2026-07-16 00:00:00
+16176	Aimee	Clemons	1979-05-21 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-08-05 00:00:00
+17192	Wilfredo	Coello Ramos	1953-05-09 00:00:00	Sulfa Antibiotics	Other			Active				No Log Entry		2025-01-10 00:00:00
+14153	Mary	Coleman	1954-09-17 00:00:00	anaphylaxis	Other	Allergy	High	Active				Luisa  Patino	2026-01-19 00:00:00	2026-02-23 00:00:00
+14153	Mary	Coleman	1954-09-17 00:00:00	hives	Other	Allergy		Active				Luisa  Patino	2026-01-19 00:00:00	2026-02-23 00:00:00
+14153	Mary	Coleman	1954-09-17 00:00:00	shortness of breath	Other	Side Effects	High	Active				Luisa  Patino	2026-01-19 00:00:00	2026-02-23 00:00:00
+16022	Patricia	Collazos Hernandez	1964-02-24 00:00:00	Piroxicam	Other			Active				Madelaine  Diaz	2023-07-19 00:00:00	2024-10-23 00:00:00
+17422	Juan	Colomina	1957-09-23 00:00:00	Iodine	Other	Allergy		Active				No Log Entry		2025-01-10 00:00:00
+17422	Juan	Colomina	1957-09-23 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2025-01-10 00:00:00
+9855	Josue	Colon	1963-04-30 00:00:00	Sulfacetamide Sodium	Other			Active				Gretel  Reyes	2020-01-29 00:00:00	2023-04-19 00:00:00
+9855	Josue	Colon	1963-04-30 00:00:00	swelling	Other	Allergy		Active				Gretel  Reyes	2020-01-29 00:00:00	2023-04-19 00:00:00
+9492	Sheila	Colon	1978-04-05 00:00:00	anaphylaxis	Other			Active				No Log Entry		2026-08-05 00:00:00
+14028	Milady	Compres	1952-02-07 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-07-22 00:00:00
+16033	Joaquin	Conejero	1949-03-22 00:00:00	Penicillin	Other			Active				Luisa  Patino	2025-01-29 00:00:00	2026-01-15 00:00:00
+17660	Ana Rosa	Contreras	1966-03-29 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2026-01-15 00:00:00
+14726	Akielah	Conway	1996-01-28 00:00:00	Morphine Sulfate	Other			Active				Mayline  Santana	2026-04-10 00:00:00	2026-07-06 00:00:00
+14726	Akielah	Conway	1996-01-28 00:00:00	Penicillin	Other			Active				Mayline  Santana	2026-04-10 00:00:00	2026-07-06 00:00:00
+14726	Akielah	Conway	1996-01-28 00:00:00	traMADol HCl	Other			Active				Mayline  Santana	2026-04-10 00:00:00	2026-07-06 00:00:00
+15390	Dino	Coradin	1981-10-18 00:00:00	Aspirin	Other			Active				No Log Entry		2023-02-10 00:00:00
+10235	Jennifer	Corrado	1980-05-08 00:00:00	anaphylaxis	Other	Allergy	High	Active				Odalys  Gonzalez	2023-06-05 00:00:00	2026-11-11 00:00:00
+16089	Dianelys	Corrales	1993-12-09 00:00:00	Penicillin	Other			Active				Madelaine  Diaz	2024-02-08 00:00:00	2024-05-22 00:00:00
+15415	Enrique	Crespo	1986-08-25 00:00:00	Penicillin G Procaine	Other			Active				No Log Entry		2023-01-26 00:00:00
+16604	Mercedes	Crespo	1952-09-24 00:00:00	Aminophylline	Other			Active				No Log Entry		2025-01-17 00:00:00
+17232	Minerva	Crespo Del Llan	1955-10-31 00:00:00	Iodine	Other	Allergy		Active				Luisa  Patino	2024-09-24 00:00:00	2026-03-27 00:00:00
+14405	Sandra	Cronin	1954-07-03 00:00:00	hives	Other			Active				No Log Entry		2023-02-08 00:00:00
+14405	Sandra	Cronin	1954-07-03 00:00:00	rash	Other			Active				No Log Entry		2023-02-08 00:00:00
+16836	Olga	Cruz	1957-03-13 00:00:00	Penicillamine	Other	Allergy		Active				Luisa  Patino	2024-05-15 00:00:00	2025-02-25 00:00:00
+10910	Julio	Cubillas Quesada	1970-12-13 00:00:00	anaphylaxis	Other	Allergy	Low	Active				Keylan  Gonzalez	2022-05-31 00:00:00	2026-03-18 00:00:00
+16569	Juana	Cuesta	1959-01-10 00:00:00	Latex	Other			Active				No Log Entry		2025-01-07 00:00:00
+12523	Marta	Cuesta	1963-01-15 00:00:00	anaphylaxis	Other	Allergy	High	Active				Veronica  Gotera	2024-02-07 00:00:00	2026-07-28 00:00:00
+17503	Kendra	Culver	1967-11-25 00:00:00	Tramadol	Other			Active				No Log Entry		2025-09-18 00:00:00
+15648	Sharon	Cunningham	1968-03-28 00:00:00	hives	Other			Active				No Log Entry		2025-05-07 00:00:00
+17595	Julio	Curbelo	1963-02-16 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2025-04-11 00:00:00
+17231	Sylvia	Dailey	1971-04-14 00:00:00	Gabapentin	Other			Active				Luisa  Patino	2025-03-31 00:00:00	2026-07-14 00:00:00
+17231	Sylvia	Dailey	1971-04-14 00:00:00	Lyrica	Other			Active				Luisa  Patino	2025-03-31 00:00:00	2026-07-14 00:00:00
+17231	Sylvia	Dailey	1971-04-14 00:00:00	Morphine Sulfate	Other			Active				Luisa  Patino	2025-03-31 00:00:00	2026-07-14 00:00:00
+15697	Andres	Daniel Sanjorge	1973-01-20 00:00:00	hives	Other			Active				No Log Entry		2023-05-12 00:00:00
+18321	Joanna	Daniels	1971-07-07 00:00:00	Novocain	Other	Allergy		Active				No Log Entry		2025-11-17 00:00:00
+15025	Ervin	Dantzler	1980-08-07 00:00:00	hives	Other			Active				Stephanie  Ho Sang	2023-04-21 00:00:00	2026-07-31 00:00:00
+16320	Carvin	Davis	1963-08-11 00:00:00	Feldene	Other			Active				No Log Entry		2025-02-07 00:00:00
+10966	Jerry	Davis	1965-12-30 00:00:00	anaphylaxis	Other	Allergy	High	Active				Odalys  Gonzalez	2023-06-07 00:00:00	2026-07-22 00:00:00
+16907	Katherine	Davis	1970-07-19 00:00:00	Gabapentin	Other			Active				No Log Entry		2026-08-04 00:00:00
+15751	MARVIN	DAVIS	1989-12-11 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-05-11 00:00:00
+18397	Edna	De Jesus Ramacciot	1959-02-01 00:00:00	Amoxicillin	Other			Active				No Log Entry		2026-04-21 00:00:00
+14233	Maria	De La Vega	1957-07-08 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-08-05 00:00:00
+14233	Maria	De La Vega	1957-07-08 00:00:00	anaphylaxis	Other	Side Effects	High	Active				No Log Entry		2026-08-05 00:00:00
+17234	Yolanda	De Moya	1970-07-10 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2026-01-21 00:00:00
+16279	Anna	De Paz	1962-05-13 00:00:00	Latex	Other			Active				No Log Entry		2024-01-22 00:00:00
+16189	Ramon	De Zayas	1957-03-18 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-01-24 00:00:00
+9523	Cynthia	Deaton	1957-09-16 00:00:00	rash	Other	Allergy	High	Active				No Log Entry		2023-02-22 00:00:00
+9494	Marlene	Decarlos	1956-08-17 00:00:00	anaphylaxis	Other			Active				No Log Entry		2023-01-13 00:00:00
+9494	Marlene	Decarlos	1956-08-17 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-01-13 00:00:00
+9494	Marlene	Decarlos	1956-08-17 00:00:00	vomiting	Other	Allergy	High	Active				No Log Entry		2023-01-13 00:00:00
+16529	Lazaro	Dehesa	1965-01-06 00:00:00	Penicillin	Other			Active				No Log Entry		2026-08-05 00:00:00
+13705	Maria	Delgadillo	1966-05-13 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2025-11-10 00:00:00
+10731	Maria	Delgado	1963-02-06 00:00:00	Penicillin G Procaine	Other			Active				No Log Entry		2026-08-06 00:00:00
+17303	Magdiel	Delgado Sosa	1984-04-07 00:00:00	Penicillin	Other			Active				No Log Entry		2025-09-26 00:00:00
+15708	Giovanna	Dell'aquila	1963-01-08 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2023-08-09 00:00:00
+14499	Miguel	Desdin	1954-07-05 00:00:00	stomach upset	Other			Active				No Log Entry		2026-07-17 00:00:00
+15893	MARIELLE	DESIR	1983-02-08 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-06-23 00:00:00
+11585	Jean	Desty	1983-07-11 00:00:00	anaphylaxis	Other	Allergy	High	Active				Alex  Grande	2022-09-28 00:00:00	2025-05-30 00:00:00
+11585	Jean	Desty	1983-07-11 00:00:00	hives	Other	Allergy	High	Active				Alex  Grande	2022-09-28 00:00:00	2025-05-30 00:00:00
+15904	Lashan	Deveaux	1967-01-22 00:00:00	anaphylaxis	Other	Allergy	High	Active				Stephanie  Ho Sang	2023-11-17 00:00:00	2026-01-12 00:00:00
+16675	Alexis	Diaz	1995-10-25 00:00:00	Penicillin	Other			Active				No Log Entry		2024-12-05 00:00:00
+14529	Damaris	Diaz	1970-01-24 00:00:00	CeleBREX	Other			Active				No Log Entry		2025-02-03 00:00:00
+14529	Damaris	Diaz	1970-01-24 00:00:00	Latex	Other			Active				No Log Entry		2025-02-03 00:00:00
+14529	Damaris	Diaz	1970-01-24 00:00:00	Penicillin	Other			Active				No Log Entry		2025-02-03 00:00:00
+14529	Damaris	Diaz	1970-01-24 00:00:00	Shrimp (Diagnostic)	Other			Active				No Log Entry		2025-02-03 00:00:00
+15811	Jesus	Diaz	1972-10-21 00:00:00	Penicillamine	Other			Active				No Log Entry		2023-05-30 00:00:00
+9190	Maria	Diaz	1939-12-27 00:00:00	Penicillamine	Other			Active				Julian  Concepcion	2021-08-03 00:00:00	2023-08-29 00:00:00
+9277	Narcisa	Diaz	1951-10-31 00:00:00	Iodine	Other			Active				No Log Entry		2024-02-23 00:00:00
+15956	Wanda	Diaz	1980-09-25 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-09-12 00:00:00
+15754	Judielis	Diaz Bernal	1996-08-16 00:00:00	anaphylaxis	Other	Side Effects	Low	Active				No Log Entry		2023-04-24 00:00:00
+15754	Judielis	Diaz Bernal	1996-08-16 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-04-24 00:00:00
+15876	Yaimi	Diaz Cabrera	1980-10-02 00:00:00	Sulfur	Other			Active				No Log Entry		2023-05-11 00:00:00
+11970	Mitchell	Diaz Jimeranes	1968-04-07 00:00:00	Carvedilol	Other			Active				No Log Entry		2026-07-23 00:00:00
+11970	Mitchell	Diaz Jimeranes	1968-04-07 00:00:00	Esmolol HCl	Other			Active				No Log Entry		2026-07-23 00:00:00
+11970	Mitchell	Diaz Jimeranes	1968-04-07 00:00:00	Minoxidil	Other			Active				No Log Entry		2026-07-23 00:00:00
+11970	Mitchell	Diaz Jimeranes	1968-04-07 00:00:00	Nipride RTU	Other			Active				No Log Entry		2026-07-23 00:00:00
+18610	Norma	Dieguez	1957-10-23 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2026-08-24 00:00:00
+16637	Miriam	Diez	1962-09-14 00:00:00	Seasonale	Other			Active				No Log Entry		2024-12-17 00:00:00
+12630	Rhonda	Dixson	1962-03-28 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-08-03 00:00:00
+15771	ANGELA	DNUMATHEWS TRANUM	1969-02-28 00:00:00	Food Allergy Formula	Other			Active				No Log Entry		2024-06-24 00:00:00
+15771	ANGELA	DNUMATHEWS TRANUM	1969-02-28 00:00:00	Latrix	Other			Active				No Log Entry		2024-06-24 00:00:00
+15771	ANGELA	DNUMATHEWS TRANUM	1969-02-28 00:00:00	Sulfacet-R	Other			Active				No Log Entry		2024-06-24 00:00:00
+18084	Barbara	Dominguez	1959-12-08 00:00:00	Bactrim	Other	Allergy		Active				No Log Entry		2025-08-29 00:00:00
+18084	Barbara	Dominguez	1959-12-08 00:00:00	Erythromycin	Other	Allergy		Active				No Log Entry		2025-08-29 00:00:00
+18084	Barbara	Dominguez	1959-12-08 00:00:00	Tetracycline	Other	Allergy		Active				No Log Entry		2025-08-29 00:00:00
+18060	Lazara	Dominguez	1967-02-21 00:00:00	Erythromycin	Other			Active				No Log Entry		2025-12-15 00:00:00
+18060	Lazara	Dominguez	1967-02-21 00:00:00	Shellfish Protein-containing Drug Products	Other			Active				No Log Entry		2025-12-15 00:00:00
+15575	Norma	Dominguez	1958-02-27 00:00:00	anaphylaxis	Other			Active				No Log Entry		2023-02-15 00:00:00
+9718	Barbara	Dopacio Martinez	1958-12-03 00:00:00	Anti-Inflammatory Enzyme	Other			Active				No Log Entry		2025-05-19 00:00:00
+9718	Barbara	Dopacio Martinez	1958-12-03 00:00:00	Aspirin	Other			Active				No Log Entry		2025-05-19 00:00:00
+9718	Barbara	Dopacio Martinez	1958-12-03 00:00:00	Penicillin G Procaine	Other			Active				No Log Entry		2025-05-19 00:00:00
+9718	Barbara	Dopacio Martinez	1958-12-03 00:00:00	Sulfacetamide Sodium	Other			Active				No Log Entry		2025-05-19 00:00:00
+14023	ROSIDALIA	DORADO	1942-01-25 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-08-16 00:00:00
+15650	Liesel	Duarte	1968-05-03 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-04-25 00:00:00
+15029	Cassandra	Dukes	1985-02-10 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-08-13 00:00:00
+17397	Christopher	Dunlap	1980-07-28 00:00:00	Penicillin	Other			Active				No Log Entry		2024-11-01 00:00:00
+16190	Michelle	Dunton	1960-07-22 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2025-10-01 00:00:00
+15895	Vanessa	Duran	1984-09-14 00:00:00	Penicillin	Other			Active				No Log Entry		2024-02-06 00:00:00
+11545	Wanda	Dushan	1960-05-14 00:00:00	NSAIDs	Other			Active				Odalys  Gonzalez	2023-02-06 00:00:00	2024-07-12 00:00:00
+16104	Lori	Ekstein	1979-07-04 00:00:00	Phenergan	Other			Active				No Log Entry		2023-11-27 00:00:00
+16226	Barbara	Enriquez	1967-09-25 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-12-01 00:00:00
+10393	Marcela	Escarcena	1957-01-16 00:00:00	anaphylaxis	Other	Allergy	High	Active				Felix M Ramirez	2019-09-04 00:00:00	2025-05-09 00:00:00
+16593	Doriselda	Escobar	1953-03-17 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-01-07 00:00:00
+16172	Yolanda	Escobar	1948-06-11 00:00:00	rash	Other	Side Effects	High	Active				No Log Entry		2023-09-27 00:00:00
+11887	Elizabeth	Escoriaza	1981-03-20 00:00:00	anaphylaxis	Other	Allergy	High	Active				Felix M Ramirez	2021-02-24 00:00:00	2025-05-02 00:00:00
+18071	Blanca	Espinosa Velazquez	1954-08-26 00:00:00	metroNIDAZOLE	Other			Active				No Log Entry		2025-09-03 00:00:00
+15817	Patricia	Estrada	1950-12-13 00:00:00	rash	Other	Allergy	High	Active				No Log Entry		2025-02-05 00:00:00
+17300	Phileana	Evans	1970-04-17 00:00:00	Iodine	Other			Active				No Log Entry		2026-07-14 00:00:00
+17300	Phileana	Evans	1970-04-17 00:00:00	Shellfish-derived Products	Other			Active				No Log Entry		2026-07-14 00:00:00
+17300	Phileana	Evans	1970-04-17 00:00:00	Sulfur	Other			Active				No Log Entry		2026-07-14 00:00:00
+13649	Bianca	Farinas	1978-02-15 00:00:00	Compazine	Other			Active				No Log Entry		2026-08-10 00:00:00
+18499	Miguel	Farinas La Paz	1949-05-08 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2026-07-27 00:00:00
+16609	Karen	Farquharson	1963-10-15 00:00:00	Cipro	Other			Active				No Log Entry		2024-01-23 00:00:00
+16609	Karen	Farquharson	1963-10-15 00:00:00	Sulfacet-R	Other			Active				No Log Entry		2024-01-23 00:00:00
+13407	Torrence	Farrington	1965-03-25 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-08-05 00:00:00
+16575	Tracey	Farrington	1964-07-12 00:00:00	Fish Flavor	Other			Active				No Log Entry		2026-04-24 00:00:00
+16575	Tracey	Farrington	1964-07-12 00:00:00	Shellfish-derived Products	Other			Active				No Log Entry		2026-04-24 00:00:00
+16526	Josefina	Fatima Blandino	1961-11-26 00:00:00	Penicillin	Other			Active				No Log Entry		2024-01-12 00:00:00
+17551	Cynthia	Faublas	1986-11-25 00:00:00	Shellfish-derived Products	Other			Active				Madelaine  Diaz	2025-04-10 00:00:00	2025-05-14 00:00:00
+15864	Francisco	Febles	1952-08-13 00:00:00	anaphylaxis	Other			Active				No Log Entry		2026-07-22 00:00:00
+15865	Mayra	Febles	1957-06-26 00:00:00	anaphylaxis	Other			Active				Veronica  Gotera	2023-11-29 00:00:00	2026-07-22 00:00:00
+17440	Tequeener	Fedee	1982-02-16 00:00:00	Latex	Other			Active				No Log Entry		2025-11-07 00:00:00
+17672	Pauline	Feder	1960-07-20 00:00:00	Sulfacet-R	Other			Active				No Log Entry		2026-07-21 00:00:00
+15243	Irma	Fernandez	1960-07-23 00:00:00	Cyproterone	Other	Allergy		Active				No Log Entry		2025-08-01 00:00:00
+15243	Irma	Fernandez	1960-07-23 00:00:00	Iodine	Other	Allergy		Active				No Log Entry		2025-08-01 00:00:00
+15243	Irma	Fernandez	1960-07-23 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2025-08-01 00:00:00
+15243	Irma	Fernandez	1960-07-23 00:00:00	Sulfur	Other	Allergy		Active				No Log Entry		2025-08-01 00:00:00
+18118	Janet	Fernandez	1998-12-23 00:00:00	Penicillin	Other			Active				No Log Entry		2026-08-05 00:00:00
+17248	Joanna	Fernandez	1985-03-04 00:00:00	Iodine	Other			Active				No Log Entry		2025-08-01 00:00:00
+17248	Joanna	Fernandez	1985-03-04 00:00:00	penicillAMINE	Other			Active				No Log Entry		2025-08-01 00:00:00
+17248	Joanna	Fernandez	1985-03-04 00:00:00	Shellfish-derived Products	Other			Active				No Log Entry		2025-08-01 00:00:00
+17344	Pedro	Fernandez	1954-01-18 00:00:00	penicillAMINE	Other			Active				No Log Entry		2024-11-08 00:00:00
+11967	ARCILIA	FERRER	1985-02-21 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2023-04-04 00:00:00
+12155	Raquel	Ferrer	1969-08-26 00:00:00	hives	Other	Side Effects	High	Active				No Log Entry		2023-11-09 00:00:00
+15396	Myriam	Ferretti	1959-08-17 00:00:00	Iodine	Other			Active				No Log Entry		2023-08-29 00:00:00
+16067	Fabiana	Ferreyra	1987-07-08 00:00:00	Iodine	Other			Active				No Log Entry		2025-04-25 00:00:00
+16067	Fabiana	Ferreyra	1987-07-08 00:00:00	Yodoxin	Other			Active				No Log Entry		2025-04-25 00:00:00
+17531	Lidia	Ferro	1957-02-24 00:00:00	Iodine	Other			Active				No Log Entry		2026-05-21 00:00:00
+17531	Lidia	Ferro	1957-02-24 00:00:00	penicillAMINE	Other			Active				No Log Entry		2026-05-21 00:00:00
+16215	Dulce	Fiallo	1953-09-12 00:00:00	anaphylaxis	Other	Allergy	High	Active				Kianfa  Martinez  LU	2023-11-20 00:00:00	2026-05-19 00:00:00
+14068	Rosa	Figueroa Rivera	1955-07-07 00:00:00	anaphylaxis	Other	Allergy	High	Active				Abrianna  Dios	2023-06-21 00:00:00	2023-12-28 00:00:00
+10412	Catheline	Fonseca	1988-07-19 00:00:00	hives	Other	Allergy	High	Active				Liliam  Martinez	2021-08-02 00:00:00	2026-07-16 00:00:00
+17412	Ramon	Fonticoba	1971-09-09 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2024-12-03 00:00:00
+16310	Susana	Foradada	1962-12-31 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2025-06-20 00:00:00
+15624	Mary	Forrester	1954-04-22 00:00:00	rash	Other	Side Effects	Low	Active				No Log Entry		2023-12-13 00:00:00
+17320	MARGARET	FRAZIER	1949-11-14 00:00:00	Aspirin	Other	Allergy		Active				No Log Entry		2025-01-14 00:00:00
+17274	Tiara	Frazier	1989-06-19 00:00:00	Penicillin	Other			Active				No Log Entry		2026-02-27 00:00:00
+17274	Tiara	Frazier	1989-06-19 00:00:00	Tramadol	Other			Active				No Log Entry		2026-02-27 00:00:00
+14836	Janette	Fullone	1963-09-11 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-09-08 00:00:00
+16464	Yunet	Fundichely	1984-12-10 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-12-12 00:00:00
+16662	FERNANDO	FUNDORA	1970-05-30 00:00:00	Penicillin	Other		High	Active				No Log Entry		2024-04-02 00:00:00
+17143	Pablo	Fundora Marrero	1962-06-30 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2024-11-08 00:00:00
+17172	TANIA	GALAN DEL RIO	1969-12-26 00:00:00	Penicillin	Other			Active				No Log Entry		2025-01-22 00:00:00
+15059	Orestes	Galvez Gongora	1958-12-12 00:00:00	Cat Dander	Other			Active				No Log Entry		2025-08-15 00:00:00
+15059	Orestes	Galvez Gongora	1958-12-12 00:00:00	Seasonale	Other			Active				No Log Entry		2025-08-15 00:00:00
+17087	Alicia	Gamboa Jerez	1946-08-17 00:00:00	Codeine	Other			Active				No Log Entry		2026-06-16 00:00:00
+17087	Alicia	Gamboa Jerez	1946-08-17 00:00:00	Sulfacet-R	Other			Active				No Log Entry		2026-06-16 00:00:00
+12026	AZALIA	GARCIA	1958-11-19 00:00:00	Cefaclor	Other			Active				No Log Entry		2023-04-11 00:00:00
+12026	AZALIA	GARCIA	1958-11-19 00:00:00	Levaquin	Other			Active				No Log Entry		2023-04-11 00:00:00
+12026	AZALIA	GARCIA	1958-11-19 00:00:00	Penicillamine	Other			Active				No Log Entry		2023-04-11 00:00:00
+10018	Barbara	Garcia	1954-03-21 00:00:00	Sulfacetamide Sodium	Other			Active				Julian  Concepcion	2021-10-01 00:00:00	2024-01-22 00:00:00
+10018	Barbara	Garcia	1954-03-21 00:00:00	anaphylaxis	Other	Allergy	High	Active				Julian  Concepcion	2021-10-01 00:00:00	2024-01-22 00:00:00
+15397	Daisy	Garcia	1948-10-11 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-08-02 00:00:00
+15649	Hirma	Garcia	1946-11-27 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-08-11 00:00:00
+15568	Maria Eugenia	Garcia	1957-09-27 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-06-02 00:00:00
+15568	Maria Eugenia	Garcia	1957-09-27 00:00:00	rash	Other	Side Effects	High	Active				No Log Entry		2023-06-02 00:00:00
+10720	Maribel	Garcia	1967-06-15 00:00:00	anaphylaxis	Other	Allergy	High	Active				Liliam  Martinez	2020-07-14 00:00:00	2025-03-20 00:00:00
+12112	YRAIDA	GARCIA	1945-04-21 00:00:00	anaphylaxis	Other	Allergy	High	Active				Erlix  Cepero	2023-11-09 00:00:00	2023-12-22 00:00:00
+12112	YRAIDA	GARCIA	1945-04-21 00:00:00	shortness of breath	Other	Side Effects	High	Active				Erlix  Cepero	2023-11-09 00:00:00	2023-12-22 00:00:00
+16672	Yvette	Garcia	1961-03-21 00:00:00	Seasonale	Other			Active				No Log Entry		2024-09-13 00:00:00
+16512	Isabel	Garcia Abrahante	1950-08-28 00:00:00	penicillAMINE	Other			Active				No Log Entry		2025-10-09 00:00:00
+16939	Noemi	Garcia Diaz	1973-06-28 00:00:00	Ciprofloxacin	Other			Active				Luisa  Patino	2024-08-19 00:00:00	2024-12-04 00:00:00
+16939	Noemi	Garcia Diaz	1973-06-28 00:00:00	Peroxyl	Other			Active				Luisa  Patino	2024-08-19 00:00:00	2024-12-04 00:00:00
+17596	Ernesto	Garcia Gonzalez	1950-07-04 00:00:00	Enalapril	Other	Allergy		Active				No Log Entry		2026-03-18 00:00:00
+16697	Yamira	Garcia Morales	1981-10-15 00:00:00	Penicillamine	Other			Active				No Log Entry		2025-09-11 00:00:00
+9886	Nancy	Garcia Ruiz	1929-12-02 00:00:00	Penicillin G Procaine	Other			Active				No Log Entry		2025-12-04 00:00:00
+17836	Maryse	Georges	1959-09-02 00:00:00	Morphine	Other			Active				No Log Entry		2026-01-15 00:00:00
+15166	Monique	Gibson	1973-06-25 00:00:00	Advil	Other			Active				No Log Entry		2024-10-17 00:00:00
+15166	Monique	Gibson	1973-06-25 00:00:00	Lisinopril	Other			Active				No Log Entry		2024-10-17 00:00:00
+18356	Caridad	Gil	1945-06-02 00:00:00	Penicillin	Other			Active				No Log Entry		2026-01-08 00:00:00
+16949	Caridad	Gomez	1957-02-20 00:00:00	Iodine	Other			Active				No Log Entry		2024-09-03 00:00:00
+16949	Caridad	Gomez	1957-02-20 00:00:00	Penicillamine	Other			Active				No Log Entry		2024-09-03 00:00:00
+16893	Edilda	Gomez	1959-04-14 00:00:00	Penicillamine	Other			Active				No Log Entry		2024-08-19 00:00:00
+12516	Gladys	Gomez	1938-09-07 00:00:00	anaphylaxis	Other	Allergy	High	Active				Yesiney  Marino	2021-08-23 00:00:00	2025-11-19 00:00:00
+12340	Barbara	Gonzalez	1960-11-03 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-08-29 00:00:00
+12154	Blanca	Gonzalez	1966-08-25 00:00:00	anaphylaxis	Other	Allergy	Low	Active				No Log Entry		2026-07-16 00:00:00
+18392	Carlos	Gonzalez	1969-07-29 00:00:00	Iodine	Other			Active				Karla  Redondo	2026-02-11 00:00:00	2026-07-06 00:00:00
+12196	Celeste	Gonzalez	1966-08-27 00:00:00	anaphylaxis	Other	Allergy	High	Active				Liliam  Martinez	2020-12-09 00:00:00	2026-01-09 00:00:00
+17550	Hugo	Gonzalez	1960-12-26 00:00:00	Penicillin	Other			Active				No Log Entry		2026-07-23 00:00:00
+17134	Jesus	Gonzalez	1954-09-15 00:00:00	rash	Other			Active				No Log Entry		2026-07-23 00:00:00
+10212	Jose	Gonzalez	1955-09-13 00:00:00	Penicillin G Procaine	Other			Active				Kianfa  Martinez  LU	2022-05-11 00:00:00	2023-07-24 00:00:00
+10212	Jose	Gonzalez	1955-09-13 00:00:00	Tylenol	Other			Active				Kianfa  Martinez  LU	2022-05-11 00:00:00	2023-07-24 00:00:00
+17120	Maria	Gonzalez	1940-04-23 00:00:00	Codeine	Other			Active				No Log Entry		2024-11-07 00:00:00
+17120	Maria	Gonzalez	1940-04-23 00:00:00	Tramadol	Other			Active				No Log Entry		2024-11-07 00:00:00
+16021	Racquel	Gonzalez	1970-10-08 00:00:00	Cyclobenzaprine	Other			Active				No Log Entry		2023-07-17 00:00:00
+16021	Racquel	Gonzalez	1970-10-08 00:00:00	Penicillin	Other			Active				No Log Entry		2023-07-17 00:00:00
+16021	Racquel	Gonzalez	1970-10-08 00:00:00	Sulfa Antibiotics	Other			Active				No Log Entry		2023-07-17 00:00:00
+9394	Silvia	Gonzalez	1961-09-17 00:00:00	Cephalexin	Other			Active				No Log Entry		2026-08-06 00:00:00
+9394	Silvia	Gonzalez	1961-09-17 00:00:00	Erythromycin	Other			Active				No Log Entry		2026-08-06 00:00:00
+9394	Silvia	Gonzalez	1961-09-17 00:00:00	Iodine	Other			Active				No Log Entry		2026-08-06 00:00:00
+9394	Silvia	Gonzalez	1961-09-17 00:00:00	latex	Other			Active				No Log Entry		2026-08-06 00:00:00
+9394	Silvia	Gonzalez	1961-09-17 00:00:00	Metronidazole	Other			Active				No Log Entry		2026-08-06 00:00:00
+9394	Silvia	Gonzalez	1961-09-17 00:00:00	Penicillin G Procaine	Other			Active				No Log Entry		2026-08-06 00:00:00
+9394	Silvia	Gonzalez	1961-09-17 00:00:00	Ribavirin	Other			Active				No Log Entry		2026-08-06 00:00:00
+9394	Silvia	Gonzalez	1961-09-17 00:00:00	Sulfacetamide Sodium	Other			Active				No Log Entry		2026-08-06 00:00:00
+9394	Silvia	Gonzalez	1961-09-17 00:00:00	SulfADIAZINE	Other			Active				No Log Entry		2026-08-06 00:00:00
+18009	Tania	Gonzalez	1976-03-29 00:00:00	Cats	Other			Active				No Log Entry		2026-02-10 00:00:00
+18009	Tania	Gonzalez	1976-03-29 00:00:00	Dogs	Other			Active				No Log Entry		2026-02-10 00:00:00
+18009	Tania	Gonzalez	1976-03-29 00:00:00	Shellfish-derived Products	Other			Active				No Log Entry		2026-02-10 00:00:00
+9414	Teresa	Gonzalez	1963-09-04 00:00:00	Erythromycin	Other			Active				No Log Entry		2026-07-14 00:00:00
+9414	Teresa	Gonzalez	1963-09-04 00:00:00	Iodine	Other			Active				No Log Entry		2026-07-14 00:00:00
+9414	Teresa	Gonzalez	1963-09-04 00:00:00	Penicillin G Procaine	Other			Active				No Log Entry		2026-07-14 00:00:00
+9414	Teresa	Gonzalez	1963-09-04 00:00:00	Sulfacetamide Sodium	Other			Active				No Log Entry		2026-07-14 00:00:00
+16942	Yamil	Gonzalez	1982-07-07 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2024-05-22 00:00:00
+15086	Yilian	Gonzalez	1984-01-11 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-03-13 00:00:00
+17937	Zobeida	Gonzalez	1950-09-22 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2026-07-01 00:00:00
+15126	Zoila	Gonzalez	1947-03-02 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-02-13 00:00:00
+15219	Clara	Gonzalez Castillo	1966-01-19 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2023-01-03 00:00:00
+16886	Elizabeth	Gonzalez Garcia	1964-05-19 00:00:00	Penicillin	Other			Active				No Log Entry		2026-07-17 00:00:00
+15847	Lizet	Gonzalez Rivero	1973-09-24 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-02-02 00:00:00
+16421	Barbara	Gonzalez Roche	1957-07-30 00:00:00	shortness of breath	Other			Active				No Log Entry		2024-05-01 00:00:00
+9898	Catherine	Gould	1961-02-06 00:00:00	anaphylaxis	Other	Allergy		Active				No Log Entry		2025-08-27 00:00:00
+9898	Catherine	Gould	1961-02-06 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2025-08-27 00:00:00
+9898	Catherine	Gould	1961-02-06 00:00:00	stomach upset	Other	Allergy		Active				No Log Entry		2025-08-27 00:00:00
+11846	Gerald	Graham	1959-06-26 00:00:00	Lisinopril	Other	Allergy		Active				Diana  Gonzalez	2023-04-10 00:00:00	2026-01-22 00:00:00
+11846	Gerald	Graham	1959-06-26 00:00:00	Penicillin	Other	Allergy		Active				Diana  Gonzalez	2023-04-10 00:00:00	2026-01-22 00:00:00
+17140	James	Graham	1941-09-09 00:00:00	Motrin	Other			Active				No Log Entry		2024-08-30 00:00:00
+17140	James	Graham	1941-09-09 00:00:00	Sulfa Antibiotics	Other			Active				No Log Entry		2024-08-30 00:00:00
+16105	Tiffany	Grande	1994-05-21 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-10-02 00:00:00
+15339	Edith	Grant	1960-12-19 00:00:00	metFORMIN HCl	Other			Active				Gabriella  Vasquez	2023-01-23 00:00:00	2023-01-16 00:00:00
+16391	Alina	Green	1950-10-05 00:00:00	Codeine Sulfate	Other			Active				No Log Entry		2024-07-31 00:00:00
+15825	Kendally	Guardia	1988-11-28 00:00:00	Ciprofloxacin	Other	Allergy		Active				Veronica  Gotera	2023-05-23 00:00:00	2023-07-12 00:00:00
+17906	Gretel	Guerra	1970-10-15 00:00:00	Iodine	Other			Active				No Log Entry		2025-07-21 00:00:00
+17906	Gretel	Guerra	1970-10-15 00:00:00	Sulfacet-R	Other			Active				No Log Entry		2025-07-21 00:00:00
+17322	Mabel	Gutierrez	1965-08-20 00:00:00	Iodine	Other	Allergy		Active				No Log Entry		2024-11-12 00:00:00
+13893	DHORIAN	GUZMAN	2008-12-29 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2023-10-30 00:00:00
+14258	Blondell	Hanley	1962-11-20 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-01-18 00:00:00
+15816	Kurt	Hanson	1962-01-18 00:00:00	hives	Other			Active				No Log Entry		2026-07-07 00:00:00
+12954	David	Hardy	1967-12-22 00:00:00	Sulfacetamide	Other			Active				Jarelys  Hernandez	2023-06-15 00:00:00	2026-07-20 00:00:00
+15245	Sabrina	Harrell	1965-09-28 00:00:00	anaphylaxis	Other	Allergy	High	Active				Veronica  Gotera	2023-04-06 00:00:00	2023-06-08 00:00:00
+13709	Melinda	Harrison	1974-09-11 00:00:00	anaphylaxis	Other	Allergy	High	Active				Keylan  Gonzalez	2022-05-17 00:00:00	2026-07-31 00:00:00
+9445	Evan	Harrow	1979-04-13 00:00:00	rash	Other	Allergy	High	Active				No Log Entry		2024-07-23 00:00:00
+10343	Latoya	Harvey	1982-09-04 00:00:00	anaphylaxis	Other	Allergy	High	Active				Liana  Oval	2023-01-10 00:00:00	2023-10-18 00:00:00
+10343	Latoya	Harvey	1982-09-04 00:00:00	hives	Other	Allergy	High	Active				Liana  Oval	2023-01-10 00:00:00	2023-10-18 00:00:00
+10343	Latoya	Harvey	1982-09-04 00:00:00	rash	Other	Allergy	High	Active				Liana  Oval	2023-01-10 00:00:00	2023-10-18 00:00:00
+12389	Paula	Henderson	1969-02-12 00:00:00	nausea and vomiting	Other	Allergy	High	Active				No Log Entry		2026-08-14 00:00:00
+17675	Andres	Hernandez	1964-03-09 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2026-07-16 00:00:00
+11797	Eder	Hernandez	1976-11-25 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2025-09-24 00:00:00
+11797	Eder	Hernandez	1976-11-25 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2025-09-24 00:00:00
+9155	Fabiola	Hernandez	1957-03-21 00:00:00	Iodine	Other			Active				No Log Entry		2026-07-27 00:00:00
+13982	Lidicis	Hernandez	1963-02-24 00:00:00	Iodine	Other			Active				No Log Entry		2025-12-17 00:00:00
+13982	Lidicis	Hernandez	1963-02-24 00:00:00	Penicillin	Other			Active				No Log Entry		2025-12-17 00:00:00
+16743	Maria	Hernandez	1963-04-19 00:00:00	Ciprofloxacin HCl	Other			Active				No Log Entry		2024-04-26 00:00:00
+16743	Maria	Hernandez	1963-04-19 00:00:00	Clindamycin HCl	Other			Active				No Log Entry		2024-04-26 00:00:00
+16743	Maria	Hernandez	1963-04-19 00:00:00	Oxycodone	Other			Active				No Log Entry		2024-04-26 00:00:00
+16743	Maria	Hernandez	1963-04-19 00:00:00	Penicillin	Other			Active				No Log Entry		2024-04-26 00:00:00
+16743	Maria	Hernandez	1963-04-19 00:00:00	Prednisone	Other			Active				No Log Entry		2024-04-26 00:00:00
+15072	Raul	Hernandez	1967-08-01 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-01-04 00:00:00
+12576	RODOLFO	HERNANDEZ	1957-05-15 00:00:00	Cortisone	Other			Active				Kianfa  Martinez  LU	2022-06-09 00:00:00	2024-04-09 00:00:00
+14101	Rosa	Hernandez	1963-10-30 00:00:00	Iodine	Other			Active				No Log Entry		2026-06-25 00:00:00
+9400	Yusimi	Hernandez	1980-04-06 00:00:00	Demerol	Other			Active				No Log Entry		2026-08-06 00:00:00
+9400	Yusimi	Hernandez	1980-04-06 00:00:00	Erythromycin	Other			Active				No Log Entry		2026-08-06 00:00:00
+9400	Yusimi	Hernandez	1980-04-06 00:00:00	Iodine	Other			Active				No Log Entry		2026-08-06 00:00:00
+9400	Yusimi	Hernandez	1980-04-06 00:00:00	Penicillin G Procaine	Other			Active				No Log Entry		2026-08-06 00:00:00
+9400	Yusimi	Hernandez	1980-04-06 00:00:00	Sulfacetamide Sodium	Other			Active				No Log Entry		2026-08-06 00:00:00
+16077	Miriam	Hernandez Armas	1961-11-14 00:00:00	Iodine	Other			Active				No Log Entry		2026-07-17 00:00:00
+17480	Zeida	Hernandez Garci	1956-05-14 00:00:00	Acetaminophen	Other			Active				No Log Entry		2025-02-14 00:00:00
+17480	Zeida	Hernandez Garci	1956-05-14 00:00:00	Albuterol	Other			Active				No Log Entry		2025-02-14 00:00:00
+13958	ZENAIDA	HERNANDEZ RIVER	1943-09-09 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-02-24 00:00:00
+17488	Amaury	Hernandez Rodriguez	1982-10-19 00:00:00	Penicillin	Other			Active				No Log Entry		2025-01-30 00:00:00
+15089	Eulleny	Herrera	1977-09-14 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-08-24 00:00:00
+16483	Leonardo	Herrera	1969-05-13 00:00:00	Penicillin	Other			Active				No Log Entry		2023-12-22 00:00:00
+9286	Maria	Herrera Aguila	1953-01-30 00:00:00	Bactrim	Other			Active				No Log Entry		2026-08-06 00:00:00
+9286	Maria	Herrera Aguila	1953-01-30 00:00:00	nausea and vomiting	Other	Allergy	High	Active				No Log Entry		2026-08-06 00:00:00
+16746	Veronica	Herrera Herrera	1961-01-12 00:00:00	Dexamethasone	Other			Active				No Log Entry		2026-04-13 00:00:00
+16746	Veronica	Herrera Herrera	1961-01-12 00:00:00	Diclofenac	Other			Active				No Log Entry		2026-04-13 00:00:00
+16746	Veronica	Herrera Herrera	1961-01-12 00:00:00	Meloxicam	Other			Active				No Log Entry		2026-04-13 00:00:00
+16746	Veronica	Herrera Herrera	1961-01-12 00:00:00	Tramadol	Other			Active				No Log Entry		2026-04-13 00:00:00
+15271	Raudel	Hevia Sanchez	1973-12-26 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-06-07 00:00:00
+17700	Ivania	Hidalgo	1969-10-06 00:00:00	Shellfish-derived Products	Other			Active				No Log Entry		2026-07-23 00:00:00
+14358	Joana	Hierrezuelo	1975-10-22 00:00:00	anaphylaxis	Other	Allergy	High	Active				Felix M Ramirez	2022-07-18 00:00:00	2025-09-10 00:00:00
+14358	Joana	Hierrezuelo	1975-10-22 00:00:00	hives	Other	Side Effects	High	Active				Felix M Ramirez	2022-07-18 00:00:00	2025-09-10 00:00:00
+16947	ASHOUNIA	HILL	1962-12-16 00:00:00	Sulfa Antibiotics	Other			Active				No Log Entry		2024-08-16 00:00:00
+15998	GREGORY	HIPPOLYTE	1969-03-01 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-01-15 00:00:00
+12439	Dontrell	Holloway	1989-09-02 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-01-15 00:00:00
+15793	Phyllis	Horn	1959-06-08 00:00:00	penicillAMINE	Other			Active				No Log Entry		2026-07-31 00:00:00
+16769	Lasonia	Hudson	1970-02-18 00:00:00	Ibuprofen	Other			Active				No Log Entry		2026-08-06 00:00:00
+17972	Monia	Hughes	1946-09-25 00:00:00	Sulfacet-R	Other	Allergy		Active				No Log Entry		2025-08-27 00:00:00
+17428	Armando	Hurtado Rizo	1955-12-02 00:00:00	Tetracycline	Other			Active				No Log Entry		2025-05-14 00:00:00
+17912	Miriam	Iglesia Morales	1946-10-14 00:00:00	Iodine (Kelp)	Other			Active				No Log Entry		2026-05-29 00:00:00
+17367	DAYSI	IRAHETA	1970-11-01 00:00:00	Iodine	Other			Active				No Log Entry		2025-09-03 00:00:00
+16128	Emilia	Irizarry	1954-09-13 00:00:00	Morphine	Other			Active				No Log Entry		2023-08-14 00:00:00
+16423	Emma	Jackson	1960-10-16 00:00:00	Gabapentin	Other			Active				No Log Entry		2024-05-03 00:00:00
+16423	Emma	Jackson	1960-10-16 00:00:00	Heparin	Other			Active				No Log Entry		2024-05-03 00:00:00
+16423	Emma	Jackson	1960-10-16 00:00:00	Ibuprofen	Other			Active				No Log Entry		2024-05-03 00:00:00
+16423	Emma	Jackson	1960-10-16 00:00:00	Naproxen	Other			Active				No Log Entry		2024-05-03 00:00:00
+15037	Christianne	Jacoby	1954-12-10 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-09-28 00:00:00
+13406	Clarence	James	1979-01-09 00:00:00	hives	Other	Allergy	High	Active				Luisa  Patino	2025-12-02 00:00:00	2026-02-17 00:00:00
+14927	Deaudra	James	1976-04-28 00:00:00	Ultram	Other			Active				No Log Entry		2026-07-23 00:00:00
+18314	Miguel	Jane Lopez	1955-06-13 00:00:00	Shellfish (Crustacean) - Crab Extract	Other	Allergy		Active				No Log Entry		2026-01-27 00:00:00
+11133	Natalie	Jean	1978-04-11 00:00:00	anaphylaxis	Other	Allergy	High	Active				Stephanie  Ho Sang	2023-06-29 00:00:00	2026-01-29 00:00:00
+11133	Natalie	Jean	1978-04-11 00:00:00	rash	Other	Allergy	High	Active				Stephanie  Ho Sang	2023-06-29 00:00:00	2026-01-29 00:00:00
+17338	Iverson	Jean Baptiste	2003-06-13 00:00:00	Shrimp Flavor	Other			Active				Karla  Redondo	2024-10-25 00:00:00	2025-04-10 00:00:00
+17532	Antonio	Jebian	1960-11-17 00:00:00	Penicillamine	Other			Active				No Log Entry		2026-03-17 00:00:00
+17532	Antonio	Jebian	1960-11-17 00:00:00	rash	Other			Active				No Log Entry		2026-03-17 00:00:00
+10914	Shakeena	Jefferson	1976-10-15 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2024-12-20 00:00:00
+13208	ENRIQUE	JEREZ	1958-02-09 00:00:00	anaphylaxis	Other	Allergy	High	Active				Samantha  Arrazacaeta	2023-09-28 00:00:00	2023-11-08 00:00:00
+18713	SORAYA	JEROME	1979-07-13 00:00:00	Percocet	Other			Active				No Log Entry		2026-07-13 00:00:00
+15755	Margo	Jester	1960-11-28 00:00:00	Aspirin	Other		High	Active				No Log Entry		2026-07-20 00:00:00
+15755	Margo	Jester	1960-11-28 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-07-20 00:00:00
+14166	Dagoberta	Jimenez	1935-03-09 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-05-31 00:00:00
+13070	Damicela	Jimenez	1963-09-17 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-08-10 00:00:00
+16343	Raymond	Jimenez	1960-05-31 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-11-15 00:00:00
+15515	Mariluz	Jimenez De Agueda	1964-09-27 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-09-23 00:00:00
+17997	James	Johnson	1971-08-13 00:00:00	Iodine	Other			Active				No Log Entry		2026-08-14 00:00:00
+16380	Sherena	Johnson	1990-03-23 00:00:00	Iodine	Other			Active				No Log Entry		2023-11-10 00:00:00
+16810	Carolyn	Jones	1949-08-23 00:00:00	Iodine	Other			Active				No Log Entry		2024-06-04 00:00:00
+16810	Carolyn	Jones	1949-08-23 00:00:00	Sulfa Antibiotics	Other			Active				No Log Entry		2024-06-04 00:00:00
+16515	Sharicka	Jones	1984-06-23 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2024-08-08 00:00:00
+14297	Thomas	Jones	1988-11-27 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-03-15 00:00:00
+18187	Kim	Jordon Miller	1957-03-07 00:00:00	Ketorolac	Other			Active				No Log Entry		2025-09-17 00:00:00
+18187	Kim	Jordon Miller	1957-03-07 00:00:00	penicillAMINE	Other			Active				No Log Entry		2025-09-17 00:00:00
+18187	Kim	Jordon Miller	1957-03-07 00:00:00	Sulfa Antibiotics	Other			Active				No Log Entry		2025-09-17 00:00:00
+12658	Keith	Junor	1958-10-10 00:00:00	anaphylaxis	Other	Allergy	High	Active				Alejandra  Shotts	2025-12-12 00:00:00	2025-12-12 00:00:00
+15125	Maria	Justiz	1954-08-02 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-08-30 00:00:00
+16865	Tana	Kahn	1986-07-30 00:00:00	Morphine	Other	Allergy		Active				No Log Entry		2025-02-12 00:00:00
+13060	Marta	Kane	1960-10-08 00:00:00	nausea and vomiting	Other	Allergy	High	Active				Karen  De La Rosa	2025-08-13 00:00:00	2026-07-16 00:00:00
+12985	Denise	Karman	1964-03-18 00:00:00	rash	Other	Allergy	High	Active				No Log Entry		2026-07-20 00:00:00
+14985	LOUIS	KATTOU	1964-09-10 00:00:00	Penicillin	Other			Active				No Log Entry		2024-09-20 00:00:00
+16922	Johnny	Keaton JR	1955-07-13 00:00:00	Fenofibrate	Other			Active				No Log Entry		2024-07-16 00:00:00
+16922	Johnny	Keaton JR	1955-07-13 00:00:00	Iodine	Other			Active				No Log Entry		2024-07-16 00:00:00
+16922	Johnny	Keaton JR	1955-07-13 00:00:00	Penicillin	Other			Active				No Log Entry		2024-07-16 00:00:00
+16922	Johnny	Keaton JR	1955-07-13 00:00:00	Shellfish-derived Products	Other			Active				No Log Entry		2024-07-16 00:00:00
+13239	Fiona	Kelleghan	1965-04-21 00:00:00	Flagyl	Other			Active				Madelaine  Diaz	2024-02-06 00:00:00	2026-08-06 00:00:00
+9919	Christopher	Kording	1973-06-08 00:00:00	anaphylaxis	Other	Allergy		Active				No Log Entry		2023-06-14 00:00:00
+16378	MICHELLE	KORNAU	1970-06-13 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-01-05 00:00:00
+16378	MICHELLE	KORNAU	1970-06-13 00:00:00	anaphylaxis	Other	Allergy	Unknown	Active				No Log Entry		2024-01-05 00:00:00
+13920	Dianne	Kuzyns	1952-12-05 00:00:00	Latex	Other			Active				No Log Entry		2025-12-04 00:00:00
+13920	Dianne	Kuzyns	1952-12-05 00:00:00	Mold	Other			Active				No Log Entry		2025-12-04 00:00:00
+16714	HUMPHREY	LACROIX	1970-06-27 00:00:00	Gabapentin	Other			Active				Juan  Restrepo	2024-10-22 00:00:00	2025-01-08 00:00:00
+12486	Rhonda	Ladler	1966-09-23 00:00:00	anaphylaxis	Other	Allergy	High	Active				Diana  Gonzalez	2022-06-07 00:00:00	2026-07-17 00:00:00
+15128	Raisa	Lamazares	1940-04-06 00:00:00	Percocet	Other	Allergy		Active				No Log Entry		2023-01-11 00:00:00
+15128	Raisa	Lamazares	1940-04-06 00:00:00	Sulfur	Other	Allergy		Active				No Log Entry		2023-01-11 00:00:00
+17427	Diego	Lamus	1989-09-30 00:00:00	Methocarbamol	Other			Active				No Log Entry		2025-02-19 00:00:00
+17427	Diego	Lamus	1989-09-30 00:00:00	Penicillamine	Other			Active				No Log Entry		2025-02-19 00:00:00
+17427	Diego	Lamus	1989-09-30 00:00:00	Prednisone	Other			Active				No Log Entry		2025-02-19 00:00:00
+16908	Ernestina	Landin	1962-02-26 00:00:00	Iodine	Other			Active				No Log Entry		2024-11-05 00:00:00
+14533	Wanda	Lane	1956-11-21 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-06-09 00:00:00
+16961	Elaina	Lanzana	1968-07-26 00:00:00	Neosporin	Other	Allergy		Active				No Log Entry		2024-08-28 00:00:00
+15551	Miriam	Lastra	1956-05-08 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-10-30 00:00:00
+16497	Jennifer	Lebon	1982-01-30 00:00:00	Percocet	Other			Active				No Log Entry		2024-02-09 00:00:00
+14113	Margarita	Ledesma	1946-10-06 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-06-02 00:00:00
+17273	Genoveva	Ledo	1957-07-06 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2025-09-24 00:00:00
+17273	Genoveva	Ledo	1957-07-06 00:00:00	Sulfacet-R	Other			Active				No Log Entry		2025-09-24 00:00:00
+16751	Linda	Lee	1969-03-11 00:00:00	Cyclobenzaprine	Other			Active				Karla  Redondo	2025-04-21 00:00:00	2026-05-27 00:00:00
+16751	Linda	Lee	1969-03-11 00:00:00	Lisinopril	Other			Active				Karla  Redondo	2025-04-21 00:00:00	2026-05-27 00:00:00
+17034	Clara	Leon	1954-03-26 00:00:00	Codeine	Other			Active				No Log Entry		2024-10-30 00:00:00
+17034	Clara	Leon	1954-03-26 00:00:00	Penicillin	Other			Active				No Log Entry		2024-10-30 00:00:00
+17034	Clara	Leon	1954-03-26 00:00:00	Percocet	Other			Active				No Log Entry		2024-10-30 00:00:00
+18237	Juan	Leon	1942-09-21 00:00:00	Lisinopril	Other			Active				No Log Entry		2026-02-25 00:00:00
+17373	Maylin	Leon	1978-11-19 00:00:00	Penicillin	Other			Active				No Log Entry		2024-10-22 00:00:00
+13220	VIVIAM	LEON	1958-08-15 00:00:00	dizziness	Other	Side Effects	High	Active				No Log Entry		2023-06-09 00:00:00
+16413	Elizabeth	Lewis	1967-03-25 00:00:00	Ibuprofen	Other			Active				No Log Entry		2024-01-08 00:00:00
+16413	Elizabeth	Lewis	1967-03-25 00:00:00	Tylenol	Other			Active				No Log Entry		2024-01-08 00:00:00
+16542	Lazara	Llauro	1936-02-29 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-02-05 00:00:00
+14940	Carlos	Lopez	1961-03-03 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-07-21 00:00:00
+15723	Jessica	Lopez	1984-06-20 00:00:00	Penicillin	Other			Active				No Log Entry		2023-04-21 00:00:00
+16433	Juana	Lopez	1961-06-16 00:00:00	Naproxen	Other			Active				No Log Entry		2024-02-08 00:00:00
+16433	Juana	Lopez	1961-06-16 00:00:00	Penicillin	Other			Active				No Log Entry		2024-02-08 00:00:00
+17472	Karol	Lopez Hernandez	1984-11-19 00:00:00	Ammonia Aromatic	Other	Allergy		Active				No Log Entry		2025-04-14 00:00:00
+10001	Maria	Lopez Rivero	1958-06-04 00:00:00	Iodine	Other			Active				Thalia  Fontirroche	2020-10-20 00:00:00	2026-07-20 00:00:00
+14596	Evelio	Lorenzo Guedes	1963-08-17 00:00:00	Penicillin G Proc & Benzathine	Other			Active				No Log Entry		2026-08-03 00:00:00
+18125	Felix	Lores Rodriguez	1960-06-10 00:00:00	Penicillin	Other			Active				No Log Entry		2025-12-19 00:00:00
+15660	ANNELIA	LOUISSAINT	1974-09-01 00:00:00	Naproxen	Other			Active				No Log Entry		2023-08-21 00:00:00
+16408	Annette	Louissaint	1967-03-02 00:00:00	Penicillin G Benzathine	Other			Active				No Log Entry		2024-03-12 00:00:00
+10883	Maria	Luy	1941-06-07 00:00:00	anaphylaxis	Other	Allergy	High	Active				Alejandra  Shotts	2025-05-21 00:00:00	2023-08-04 00:00:00
+18182	Scott	Macdonald	1958-08-18 00:00:00	Iodine	Other			Active				No Log Entry		2026-02-10 00:00:00
+15838	John	Maceda	1960-04-24 00:00:00	anaphylaxis	Other			Active				No Log Entry		2026-01-16 00:00:00
+16449	Jose Luis	Machuat	1985-02-02 00:00:00	Penicillin	Other			Active				No Log Entry		2024-02-12 00:00:00
+14804	Sheria	Mack	1977-12-31 00:00:00	Penicillin	Other			Active				No Log Entry		2026-07-20 00:00:00
+17053	Kirizue	Madrazo Arteaga	1972-05-16 00:00:00	Penicillin	Other			Active				No Log Entry		2026-04-24 00:00:00
+15917	Jorge	Madrigal	1974-11-15 00:00:00	stomach upset	Other	Side Effects	Low	Active				No Log Entry		2023-07-05 00:00:00
+12583	HILDA	MAIQUEZ DIAZ	1947-03-13 00:00:00	anaphylaxis	Other	Allergy	High	Active				Abrianna  Dios	2023-09-13 00:00:00	2024-07-15 00:00:00
+12863	LINA	MALDONADO	1946-09-23 00:00:00	Penicillin	Other			Active				No Log Entry		2023-01-02 00:00:00
+13713	Carl	Manning	1962-07-30 00:00:00	Niacin	Other			Active				No Log Entry		2023-08-18 00:00:00
+9586	Donna	Marchese	1958-06-28 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2023-03-08 00:00:00
+14147	Maria	Marcos	1960-10-15 00:00:00	rash	Other	Allergy	High	Active				No Log Entry		2025-09-17 00:00:00
+16755	Vanessa	Marki	1978-09-27 00:00:00	Cortisone	Other			Active				No Log Entry		2024-11-06 00:00:00
+12213	Nicole	Marshall	1971-09-18 00:00:00	Ibuprofen	Other			Active				Vivian  Mora Robaina	2026-04-27 00:00:00	2026-08-06 00:00:00
+12213	Nicole	Marshall	1971-09-18 00:00:00	traMADol	Other			Active				Vivian  Mora Robaina	2026-04-27 00:00:00	2026-08-06 00:00:00
+15373	Santiago	Martan	1991-11-08 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-02-15 00:00:00
+17220	Olivia	Martell De Palacio	1949-11-09 00:00:00	Penicillin	Other			Active				No Log Entry		2026-05-08 00:00:00
+11560	Marlen	Martin	1966-04-30 00:00:00	Erythromycin	Other			Active				Madelaine  Diaz	2024-09-30 00:00:00	2026-07-21 00:00:00
+16097	Samantha	Martin	1989-10-13 00:00:00	Vicodin	Other			Active				Ana  Campos	2025-08-07 00:00:00	2026-07-21 00:00:00
+15309	Alina	Martinez	1959-03-13 00:00:00	Iodine	Other			Active				Madelaine  Diaz	2023-06-08 00:00:00	2023-08-24 00:00:00
+15071	Armando	Martinez	1944-09-14 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-01-18 00:00:00
+15539	Belkis	Martinez	1965-06-10 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-02-27 00:00:00
+15688	Diego	Martinez	1947-11-08 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-07-27 00:00:00
+12364	Frank	Martinez	1966-03-22 00:00:00	anaphylaxis	Other	Allergy	High	Active				Diana  Gonzalez	2022-11-14 00:00:00	2026-07-22 00:00:00
+17533	Ines	Martinez	1939-12-28 00:00:00	Compazine	Other			Active				Luisa  Patino	2025-12-05 00:00:00	2026-08-06 00:00:00
+15204	Inocencia	Martinez	1956-12-28 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-08-11 00:00:00
+17050	Nubia	Martinez	1962-06-11 00:00:00	Iodine	Other			Active				No Log Entry		2025-10-15 00:00:00
+17050	Nubia	Martinez	1962-06-11 00:00:00	Lipitor	Other			Active				No Log Entry		2025-10-15 00:00:00
+9399	Andres	Martinez Brizuela	1967-09-21 00:00:00	Iodine	Other			Active				Madelaine  Diaz	2025-02-10 00:00:00	2026-01-22 00:00:00
+9399	Andres	Martinez Brizuela	1967-09-21 00:00:00	Penicillin G Procaine	Other			Active				Madelaine  Diaz	2025-02-10 00:00:00	2026-01-22 00:00:00
+9399	Andres	Martinez Brizuela	1967-09-21 00:00:00	anaphylaxis	Other	Allergy	High	Active				Madelaine  Diaz	2025-02-10 00:00:00	2026-01-22 00:00:00
+18343	Joel	Martinez Chavez	1973-11-03 00:00:00	Penicillin	Other			Active				No Log Entry		2025-11-19 00:00:00
+16657	Mirta	Martinez Gonzalez	1948-05-15 00:00:00	Iodine	Other			Active				No Log Entry		2024-05-13 00:00:00
+16657	Mirta	Martinez Gonzalez	1948-05-15 00:00:00	Thimerosal	Other			Active				No Log Entry		2024-05-13 00:00:00
+17723	Milagros	Martinez Herreras	1950-07-15 00:00:00	Morphine	Other	Allergy		Active				No Log Entry		2026-07-22 00:00:00
+16619	July	Martinez Morales	1989-04-24 00:00:00	Penicillin	Other			Active				No Log Entry		2024-09-25 00:00:00
+16619	July	Martinez Morales	1989-04-24 00:00:00	Penicillin G Benzathine	Other			Active				No Log Entry		2024-09-25 00:00:00
+18168	Oscar	Martinez Nieto	1968-04-28 00:00:00	Trimethoprim	Other	Allergy		Active				No Log Entry		2026-01-09 00:00:00
+11197	Aida	Martinez Roman	1967-09-01 00:00:00	Lyrica	Other			Active				No Log Entry		2026-01-27 00:00:00
+11197	Aida	Martinez Roman	1967-09-01 00:00:00	Metformin HCl	Other			Active				No Log Entry		2026-01-27 00:00:00
+11197	Aida	Martinez Roman	1967-09-01 00:00:00	MethylPREDNISolone	Other			Active				No Log Entry		2026-01-27 00:00:00
+13730	Mary	Mason	1951-01-08 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-12-15 00:00:00
+13730	Mary	Mason	1951-01-08 00:00:00	rash	Other	Allergy	High	Active				No Log Entry		2023-12-15 00:00:00
+16872	ANGELA	MATHEWS TRANUMN	1969-02-28 00:00:00	Latex	Other			Active				No Log Entry		2024-10-14 00:00:00
+16872	ANGELA	MATHEWS TRANUMN	1969-02-28 00:00:00	Sulfa Antibiotics	Other			Active				No Log Entry		2024-10-14 00:00:00
+17202	Helen	Matos-alvarez	1971-03-09 00:00:00	Latex	Other			Active				No Log Entry		2024-09-27 00:00:00
+10661	Rima	McCall	1973-05-27 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2026-07-31 00:00:00
+10661	Rima	McCall	1973-05-27 00:00:00	rash	Other	Allergy	High	Active				No Log Entry		2026-07-31 00:00:00
+18649	Roderick	MCCOY	1980-09-02 00:00:00	Aspirin	Other	Allergy		Active				No Log Entry		2026-06-10 00:00:00
+16194	Afeni	McCrea	2001-02-14 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2023-09-27 00:00:00
+9682	Yolanda	Mcfadden	1946-03-19 00:00:00	anaphylaxis	Other	Allergy	High	Active				Darlene  Santana	2025-04-07 00:00:00	2026-01-30 00:00:00
+9682	Yolanda	Mcfadden	1946-03-19 00:00:00	hives	Other	Allergy	High	Active				Darlene  Santana	2025-04-07 00:00:00	2026-01-30 00:00:00
+9682	Yolanda	Mcfadden	1946-03-19 00:00:00	stomach upset	Other	Allergy	High	Active				Darlene  Santana	2025-04-07 00:00:00	2026-01-30 00:00:00
+14805	Jarrett	Mcneal	1973-10-23 00:00:00	rash	Other			Active				No Log Entry		2026-07-30 00:00:00
+14146	Ketty	Mederos	1973-04-16 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-07-08 00:00:00
+13059	ALEC	MEDINA	1994-03-24 00:00:00	hives	Other	Allergy	High	Active				Yesiney  Marino	2022-03-01 00:00:00	2023-10-06 00:00:00
+18378	Luisana	Medina	1987-01-26 00:00:00	Shellfish Protein-containing Drug Products	Other			Active				No Log Entry		2026-02-23 00:00:00
+18585	Jose	Mejia Hernandez	1961-09-21 00:00:00	Penicillin	Other			Active				No Log Entry		2026-07-31 00:00:00
+18585	Jose	Mejia Hernandez	1961-09-21 00:00:00	Potassium	Other			Active				No Log Entry		2026-07-31 00:00:00
+17027	Gala	Melton	1966-02-11 00:00:00	Cloxacillin	Other			Active				No Log Entry		2026-01-07 00:00:00
+17027	Gala	Melton	1966-02-11 00:00:00	Codeine	Other			Active				No Log Entry		2026-01-07 00:00:00
+17027	Gala	Melton	1966-02-11 00:00:00	Penicillin	Other			Active				No Log Entry		2026-01-07 00:00:00
+13300	Waldo	Mesa	1967-12-28 00:00:00	anaphylaxis	Other	Allergy	High	Active				Madelaine  Diaz	2024-10-03 00:00:00	2026-08-13 00:00:00
+12942	Francisco	Mesa Casteleiro	1964-07-25 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2025-10-24 00:00:00
+15726	Barbara	Meyers	1957-12-02 00:00:00	Bactrim	Other			Active				No Log Entry		2024-02-26 00:00:00
+14998	Concepcion	Meza	1964-12-08 00:00:00	diarrhea	Other	Allergy	High	Active				Karla  Redondo	2025-05-14 00:00:00	2026-07-17 00:00:00
+14998	Concepcion	Meza	1964-12-08 00:00:00	diarrhea	Other	Allergy	Low	Active				Karla  Redondo	2025-05-14 00:00:00	2026-07-17 00:00:00
+9819	Laurie	Minnich	1959-10-04 00:00:00	anaphylaxis	Other	Allergy		Active				Stephanie  Ho Sang	2023-09-08 00:00:00	2024-09-24 00:00:00
+15676	Jannette	Miranda	1968-01-31 00:00:00	Iodine	Other			Active				No Log Entry		2023-06-30 00:00:00
+13888	Maria E	Miranda	1954-05-23 00:00:00	Penicillin G Proc & Benzathine	Other			Active				No Log Entry		2026-07-21 00:00:00
+18285	Melissa	Miranda	1980-02-25 00:00:00	Morphine	Other			Active				No Log Entry		2025-10-22 00:00:00
+18466	Frank	Miranda Reyes	1970-10-12 00:00:00	Sulfur	Other	Allergy		Active				No Log Entry		2026-07-13 00:00:00
+16494	Tarsharra	Mitchell	1972-07-28 00:00:00	anaphylaxis	Other	Side Effects	High	Active				No Log Entry		2026-08-05 00:00:00
+10168	Donna	Mixon	1963-05-29 00:00:00	Penicillin G Procaine	Other			Active				No Log Entry		2025-11-20 00:00:00
+10168	Donna	Mixon	1963-05-29 00:00:00	Trimethoprim-Sulfamethoxazole	Other			Active				No Log Entry		2025-11-20 00:00:00
+17112	Ruben	Molero	2003-02-04 00:00:00	Dust Mites	Other			Active				No Log Entry		2025-02-28 00:00:00
+17112	Ruben	Molero	2003-02-04 00:00:00	Pollen	Other			Active				No Log Entry		2025-02-28 00:00:00
+15992	Sandra	Molina	1965-02-27 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2025-01-22 00:00:00
+15992	Sandra	Molina	1965-02-27 00:00:00	hives	Other		High	Active				No Log Entry		2025-01-22 00:00:00
+16283	Tequsata	Moncur	1988-12-02 00:00:00	Zosyn	Other			Active				No Log Entry		2023-09-05 00:00:00
+17003	Jorge	Montenegro	1950-04-04 00:00:00	Penicillin	Other			Active				Darlene  Santana	2025-05-07 00:00:00	2025-08-08 00:00:00
+13324	Luis	Montero	1944-08-25 00:00:00	Levaquin	Other			Active				Darlene  Santana	2025-04-28 00:00:00	2026-07-14 00:00:00
+17521	Carlos	Montoya	1969-10-18 00:00:00	Grass Mix Pollens Allergen Ext	Other	Allergy		Active				No Log Entry		2026-07-31 00:00:00
+17649	Natalia	Montoya	1985-04-01 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2026-03-30 00:00:00
+15732	Juan Antonio	Moralejo	1941-03-17 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-06-16 00:00:00
+16280	Anabel	Morales	1963-10-07 00:00:00	Codeine Sulfate	Other			Active				Veronica  Gotera	2023-12-11 00:00:00	2024-06-04 00:00:00
+12263	Marcos	Morales	1973-04-26 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-04-25 00:00:00
+10675	Myron	Morales	1968-01-19 00:00:00	Phenobarbital	Other			Active				Luisa  Patino	2025-03-24 00:00:00	2026-07-30 00:00:00
+17325	Maria	Morales  Fernandez	1961-01-10 00:00:00	Penicillin	Other			Active				No Log Entry		2025-06-05 00:00:00
+16689	Yusmary	Moreno	1980-05-29 00:00:00	Penicillin	Other	Allergy		Active				Juan  Restrepo	2025-02-27 00:00:00	2026-03-26 00:00:00
+15486	Mileidys	Morera Ramil	1978-02-07 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2025-12-22 00:00:00
+15535	Susan	Morrow	1955-04-28 00:00:00	hives	Other			Active				No Log Entry		2023-02-15 00:00:00
+16088	RAYMOND	MOSER	1980-11-26 00:00:00	Penicillin	Other			Active				No Log Entry		2023-09-22 00:00:00
+16301	Yesleidi	Mosquera	1975-08-23 00:00:00	Iodine	Other			Active				No Log Entry		2024-09-26 00:00:00
+15489	Alyssa	Munoz	1999-05-06 00:00:00	anaphylaxis	Other	Side Effects	High	Active				No Log Entry		2023-01-13 00:00:00
+15630	Julio	Munoz	1967-05-29 00:00:00	anaphylaxis	Other			Active				No Log Entry		2024-02-29 00:00:00
+16595	Lupe	Munoz	1955-08-21 00:00:00	Vicodin	Other			Active				No Log Entry		2025-08-27 00:00:00
+15664	Madelaine	Munoz	1946-09-01 00:00:00	Iodine	Other	Allergy		Active				No Log Entry		2026-02-05 00:00:00
+15102	Yusimy	Murgado	1981-10-18 00:00:00	Penicillin	Other			Active				No Log Entry		2026-07-09 00:00:00
+17119	Caridad	Murgado Arocha	1949-09-08 00:00:00	Penicillamine	Other			Active				No Log Entry		2025-08-26 00:00:00
+17294	Assissi	Nadayil	1960-12-22 00:00:00	Amoxicillin	Other			Active				No Log Entry		2024-10-31 00:00:00
+17294	Assissi	Nadayil	1960-12-22 00:00:00	Clindamycin	Other			Active				No Log Entry		2024-10-31 00:00:00
+17294	Assissi	Nadayil	1960-12-22 00:00:00	Flagyl	Other			Active				No Log Entry		2024-10-31 00:00:00
+17294	Assissi	Nadayil	1960-12-22 00:00:00	Penicillin	Other			Active				No Log Entry		2024-10-31 00:00:00
+17294	Assissi	Nadayil	1960-12-22 00:00:00	Singulair	Other			Active				No Log Entry		2024-10-31 00:00:00
+9606	Susan	Nappi	1955-07-20 00:00:00	hives	Other			Active				No Log Entry		2024-09-13 00:00:00
+15376	Angela Matilde	Naranjo Lopez	1953-12-07 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-03-24 00:00:00
+10129	Zoraida	Naranjo Rivero	1958-12-19 00:00:00	Iodine	Other			Active				Liliam  Martinez	2020-08-05 00:00:00	2026-07-21 00:00:00
+10129	Zoraida	Naranjo Rivero	1958-12-19 00:00:00	Lidocaine	Other			Active				Liliam  Martinez	2020-08-05 00:00:00	2026-07-21 00:00:00
+10129	Zoraida	Naranjo Rivero	1958-12-19 00:00:00	Penicillin G Procaine	Other			Active				Liliam  Martinez	2020-08-05 00:00:00	2026-07-21 00:00:00
+18003	Mario	Negrin	1960-02-04 00:00:00	Aminophylline	Other			Active				No Log Entry		2025-08-18 00:00:00
+13328	Alonzo	Newbold	1952-03-23 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-01-08 00:00:00
+12866	Maxine	Newbold	1957-12-29 00:00:00	anaphylaxis	Other	Allergy	High	Active				Karla  Redondo	2024-06-19 00:00:00	2026-01-08 00:00:00
+12866	Maxine	Newbold	1957-12-29 00:00:00	hives	Other	Allergy	High	Active				Karla  Redondo	2024-06-19 00:00:00	2026-01-08 00:00:00
+13015	Amparo	Niebla Paez	1965-10-27 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-08-06 00:00:00
+16759	Meylan	Nodal	1961-09-25 00:00:00	penicillAMINE	Other			Active				Karla  Redondo	2026-05-08 00:00:00	2026-06-02 00:00:00
+16951	Mirta	Nodalse	1945-04-18 00:00:00	Penicillamine	Other			Active				No Log Entry		2026-05-14 00:00:00
+14766	Orlando	Noriega	1964-01-09 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-07-17 00:00:00
+9268	Maria	Nunez	1946-01-10 00:00:00	Aminophylline	Other			Active				Kianfa  Martinez- Lu	2019-03-12 00:00:00	2023-11-28 00:00:00
+9268	Maria	Nunez	1946-01-10 00:00:00	Penicillin G Procaine	Other			Active				Kianfa  Martinez- Lu	2019-03-12 00:00:00	2023-11-28 00:00:00
+15683	Paul	Nunez	1996-11-10 00:00:00	Cats Claw	Other			Active				Darlene  Santana	2026-01-14 00:00:00	2026-07-30 00:00:00
+14584	Natalia	Nunez Soto	1957-04-02 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-07-20 00:00:00
+17654	Gilberto	Ocando	1978-09-26 00:00:00	Iodine	Other			Active				No Log Entry		2025-04-02 00:00:00
+17654	Gilberto	Ocando	1978-09-26 00:00:00	NSAIDs	Other			Active				No Log Entry		2025-04-02 00:00:00
+15750	Blanca	Ojeda	1955-09-17 00:00:00	Meloxicam	Other			Active				No Log Entry		2023-05-19 00:00:00
+15750	Blanca	Ojeda	1955-09-17 00:00:00	Nabumetone	Other			Active				No Log Entry		2023-05-19 00:00:00
+15750	Blanca	Ojeda	1955-09-17 00:00:00	Percocet	Other			Active				No Log Entry		2023-05-19 00:00:00
+15750	Blanca	Ojeda	1955-09-17 00:00:00	Phenazopyridine	Other			Active				No Log Entry		2023-05-19 00:00:00
+15750	Blanca	Ojeda	1955-09-17 00:00:00	Valium	Other			Active				No Log Entry		2023-05-19 00:00:00
+14583	Jesus	Ojeda De Los Cuetos	1956-04-25 00:00:00	Penicillin G Procaine	Other			Active				No Log Entry		2026-07-20 00:00:00
+15921	Jorge	Oliva	1958-11-08 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2023-08-02 00:00:00
+18518	Yudenia	Ordunez	1978-12-24 00:00:00	Pollen (e.g. tree, grass)	Other	Allergy		Active				No Log Entry		2026-07-14 00:00:00
+12211	Stephanie	Orent	1953-02-28 00:00:00	anaphylaxis	Other	Allergy	High	Active				Karen  De La Rosa	2025-06-05 00:00:00	2026-07-20 00:00:00
+14652	Aimet	Ortega	1971-06-06 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-07-17 00:00:00
+9759	Sharene	Ortiz	1971-12-24 00:00:00	anaphylaxis	Other	Allergy		Active				Felix M Ramirez	2021-12-07 00:00:00	2024-05-28 00:00:00
+16491	Blanca	Ossa	1943-05-15 00:00:00	Baclofen	Other			Active				No Log Entry		2024-02-16 00:00:00
+16491	Blanca	Ossa	1943-05-15 00:00:00	Oxycodone	Other			Active				No Log Entry		2024-02-16 00:00:00
+16491	Blanca	Ossa	1943-05-15 00:00:00	Percocet	Other			Active				No Log Entry		2024-02-16 00:00:00
+16491	Blanca	Ossa	1943-05-15 00:00:00	Simvastatin	Other			Active				No Log Entry		2024-02-16 00:00:00
+16491	Blanca	Ossa	1943-05-15 00:00:00	Tramadol	Other			Active				No Log Entry		2024-02-16 00:00:00
+13575	Jose	Osuna Lugo	1968-08-12 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2025-03-19 00:00:00
+14521	Lesbia	Oviedo	1965-08-11 00:00:00	hives	Other	Allergy	Unknown	Active				ANA  PEREZ	2024-01-29 00:00:00	2025-04-23 00:00:00
+11252	Joseph	Owanikin	1953-08-05 00:00:00	Metformin HCl	Other			Active				No Log Entry		2023-11-14 00:00:00
+16613	Osana	Pacheco	1958-11-27 00:00:00	Ery-Tab	Other			Active				No Log Entry		2024-05-22 00:00:00
+16613	Osana	Pacheco	1958-11-27 00:00:00	metroNIDAZOLE	Other			Active				No Log Entry		2024-05-22 00:00:00
+16613	Osana	Pacheco	1958-11-27 00:00:00	penicillAMINE	Other			Active				No Log Entry		2024-05-22 00:00:00
+14563	Suheily	Padilla	1990-11-12 00:00:00	anaphylaxis	Other	Side Effects	High	Active				No Log Entry		2023-08-04 00:00:00
+18401	Felicia	Padilla Gonzalez	1953-08-01 00:00:00	Penicillin	Other			Active				No Log Entry		2026-05-14 00:00:00
+15529	Paula	Pagan	1949-06-29 00:00:00	Penicillin	Other			Active				No Log Entry		2023-01-25 00:00:00
+15529	Paula	Pagan	1949-06-29 00:00:00	Sulfa Antibiotics	Other			Active				No Log Entry		2023-01-25 00:00:00
+15392	AUDREY	PALMER	1941-12-13 00:00:00	Cipro	Other			Active				No Log Entry		2024-04-05 00:00:00
+15392	AUDREY	PALMER	1941-12-13 00:00:00	Lisinopril	Other			Active				No Log Entry		2024-04-05 00:00:00
+15392	AUDREY	PALMER	1941-12-13 00:00:00	Penicillin	Other			Active				No Log Entry		2024-04-05 00:00:00
+16985	Lillian	Palmer	1960-12-22 00:00:00	Demerol	Other			Active				No Log Entry		2025-12-10 00:00:00
+17324	Sandra	Panta	1969-12-19 00:00:00	Cipro	Other	Allergy		Active				No Log Entry		2025-02-05 00:00:00
+17324	Sandra	Panta	1969-12-19 00:00:00	Ciprofloxacin	Other	Allergy		Active				No Log Entry		2025-02-05 00:00:00
+17324	Sandra	Panta	1969-12-19 00:00:00	Lisinopril	Other	Allergy		Active				No Log Entry		2025-02-05 00:00:00
+14551	Johanna	Pardo	1980-01-31 00:00:00	Shellfish-derived Products	Other			Active				No Log Entry		2024-03-12 00:00:00
+9224	Margarita	Pardo	1956-12-23 00:00:00	Iodine	Other			Active				Gabriella  Vasquez	2022-03-02 00:00:00	2023-07-18 00:00:00
+9224	Margarita	Pardo	1956-12-23 00:00:00	Sulfacetamide Sodium	Other			Active				Gabriella  Vasquez	2022-03-02 00:00:00	2023-07-18 00:00:00
+17768	Onelia	Pardo	1959-08-05 00:00:00	Shellfish-derived Products	Other			Active				No Log Entry		2025-06-24 00:00:00
+18313	Mirta	Pascual Martinez	1972-05-10 00:00:00	Latex	Other			Active				No Log Entry		2026-04-20 00:00:00
+9360	Patricia	Patrick	1969-07-17 00:00:00	Gabapentin	Other			Active				Mayda  Torres	2020-11-30 00:00:00	2026-07-23 00:00:00
+9360	Patricia	Patrick	1969-07-17 00:00:00	Tramadol HCl	Other			Active				Mayda  Torres	2020-11-30 00:00:00	2026-07-23 00:00:00
+9360	Patricia	Patrick	1969-07-17 00:00:00	Vicodin	Other			Active				Mayda  Torres	2020-11-30 00:00:00	2026-07-23 00:00:00
+17518	Priscilla	Patrick	1977-10-28 00:00:00	Betadine	Other			Active				No Log Entry		2026-07-22 00:00:00
+17518	Priscilla	Patrick	1977-10-28 00:00:00	Shellfish-derived Products	Other			Active				No Log Entry		2026-07-22 00:00:00
+11655	Ana	Patterson	1962-09-03 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-02-15 00:00:00
+15507	Blanca	Pavon	1964-02-18 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-06-21 00:00:00
+15507	Blanca	Pavon	1964-02-18 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2023-06-21 00:00:00
+12277	Sheila	Payne	1964-09-16 00:00:00	anaphylaxis	Other	Allergy	High	Active				Thalia  Fontirroche	2021-01-27 00:00:00	2025-12-10 00:00:00
+16422	Frances	Pedraza	1970-06-16 00:00:00	stomach upset	Other	Allergy	High	Active				No Log Entry		2024-01-26 00:00:00
+10516	Josefina	Pena Sanchez	1947-05-18 00:00:00	hives	Other	Side Effects	High	Active				No Log Entry		2026-06-15 00:00:00
+10516	Josefina	Pena Sanchez	1947-05-18 00:00:00	nausea and vomiting	Other	Side Effects	High	Active				No Log Entry		2026-06-15 00:00:00
+15883	Sheila	Pender	1957-10-15 00:00:00	Penicillin	Other			Active				Stephanie  Ho Sang	2023-06-19 00:00:00	2026-07-22 00:00:00
+17952	Ailyn	Perez	1983-06-09 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2025-12-05 00:00:00
+16113	ANA	Perez	2001-07-22 00:00:00	Albuterol	Other	Allergy		Active				No Log Entry		2025-03-26 00:00:00
+9673	Aurelio	Perez	1983-12-11 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-08-05 00:00:00
+9293	Beatriz	Perez	1968-04-18 00:00:00	Penicillin G Procaine	Other			Active				MELISSA  DOMINGUEZ	2024-12-23 00:00:00	2026-08-11 00:00:00
+15567	Caridad	Perez	1957-03-26 00:00:00	Penicillin	Other			Active				No Log Entry		2023-02-15 00:00:00
+15741	Cynthia	Perez	1991-06-06 00:00:00	Latex	Other			Active				No Log Entry		2023-04-21 00:00:00
+15741	Cynthia	Perez	1991-06-06 00:00:00	Pineapple Extract	Other			Active				No Log Entry		2023-04-21 00:00:00
+16707	ENID E	PEREZ	1961-10-27 00:00:00	Dilantin	Other			Active				No Log Entry		2024-05-01 00:00:00
+16707	ENID E	PEREZ	1961-10-27 00:00:00	Tylenol	Other			Active				No Log Entry		2024-05-01 00:00:00
+18188	Enida	Perez	1966-10-25 00:00:00	Penicillin	Other			Active				No Log Entry		2025-11-20 00:00:00
+15347	Maribel	Perez	1968-08-15 00:00:00	Leflunomide	Other			Active				No Log Entry		2025-12-01 00:00:00
+15347	Maribel	Perez	1968-08-15 00:00:00	Methotrexate	Other			Active				No Log Entry		2025-12-01 00:00:00
+17819	Osleidys	Perez	1976-08-02 00:00:00	penicillAMINE	Other			Active				No Log Entry		2025-07-16 00:00:00
+16472	Pedro	Perez	1963-01-05 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-01-03 00:00:00
+15875	Rebeca	Perez	1978-12-09 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-12-22 00:00:00
+11840	Regina	Perez	1956-09-07 00:00:00	cranberry	Other			Active				No Log Entry		2023-07-21 00:00:00
+11840	Regina	Perez	1956-09-07 00:00:00	anaphylaxis	Other	Allergy		Active				No Log Entry		2023-07-21 00:00:00
+9479	Wendy	Perez	1976-12-27 00:00:00	Vancomycin HCl	Other			Active				Yesiney  Marino	2022-06-23 00:00:00	2024-02-15 00:00:00
+9479	Wendy	Perez	1976-12-27 00:00:00	hives	Other	Allergy	High	Active				Yesiney  Marino	2022-06-23 00:00:00	2024-02-15 00:00:00
+15090	Maria	Perez Almeida	1962-06-20 00:00:00	penicillAMINE	Other	Allergy	High	Active				No Log Entry		2026-04-24 00:00:00
+17406	Maria	Perez Castellanos	1953-12-31 00:00:00	penicillAMINE	Other			Active				No Log Entry		2025-12-19 00:00:00
+16849	Mildrey	Perez Martinez	1973-12-01 00:00:00	Penicillin	Other			Active				No Log Entry		2024-12-06 00:00:00
+12013	Serafina	Perez Perez	1947-09-09 00:00:00	anaphylaxis	Other	Allergy	High	Active				Veronica  Gotera	2024-07-02 00:00:00	2026-01-16 00:00:00
+12013	Serafina	Perez Perez	1947-09-09 00:00:00	hives	Other	Allergy		Active				Veronica  Gotera	2024-07-02 00:00:00	2026-01-16 00:00:00
+10559	John	Perretta	1970-01-26 00:00:00	Soma	Other			Active				Felix M Ramirez	2020-10-14 00:00:00	2023-05-19 00:00:00
+17299	Jena	Petraglia	1980-04-03 00:00:00	Penicillin	Other			Active				No Log Entry		2026-07-17 00:00:00
+17299	Jena	Petraglia	1980-04-03 00:00:00	Tramadol	Other			Active				No Log Entry		2026-07-17 00:00:00
+12351	John	Petraglia	1953-12-12 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-04-29 00:00:00
+15550	Maria	Piedras	1949-05-13 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-06-14 00:00:00
+15289	Mary	Pierce	1971-03-04 00:00:00	Iodine	Other	Allergy		Active				Felix M Ramirez	2026-07-06 00:00:00	2026-08-05 00:00:00
+17677	Edna	Pierre	2000-08-08 00:00:00	Iodine	Other			Active				No Log Entry		2025-03-12 00:00:00
+14885	Nitida	Pilarte Rivas	1962-11-06 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2025-07-11 00:00:00
+12540	Osmel	Pimienta Morales	1972-11-20 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-08-11 00:00:00
+16456	Dorothy	Pinto	1946-01-25 00:00:00	Levoxyl	Other			Active				No Log Entry		2024-11-26 00:00:00
+16456	Dorothy	Pinto	1946-01-25 00:00:00	Penicillin	Other			Active				No Log Entry		2024-11-26 00:00:00
+16456	Dorothy	Pinto	1946-01-25 00:00:00	Shellfish-derived Products	Other			Active				No Log Entry		2024-11-26 00:00:00
+9590	Amanda	Pittman	1939-03-10 00:00:00	rash	Other	Allergy	High	Active				No Log Entry		2025-12-05 00:00:00
+9590	Amanda	Pittman	1939-03-10 00:00:00	shortness of breath	Other	Allergy	High	Active				No Log Entry		2025-12-05 00:00:00
+9590	Amanda	Pittman	1939-03-10 00:00:00	swelling	Other	Allergy		Active				No Log Entry		2025-12-05 00:00:00
+9646	Glenn	Plemondon	1973-06-05 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-08-05 00:00:00
+17759	AQUILINA	PORTALES	1953-01-04 00:00:00	Iodine	Other	Allergy		Active				No Log Entry		2025-07-09 00:00:00
+17759	AQUILINA	PORTALES	1953-01-04 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2025-07-09 00:00:00
+16429	Jorge	Porter	1960-03-02 00:00:00	Iodine	Other			Active				No Log Entry		2024-10-30 00:00:00
+15978	Meyra	Porto	1970-03-23 00:00:00	Gluten	Other			Active				No Log Entry		2023-11-15 00:00:00
+15978	Meyra	Porto	1970-03-23 00:00:00	Iodine	Other			Active				No Log Entry		2023-11-15 00:00:00
+15901	William	Posada	1966-08-28 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-06-16 00:00:00
+9176	Susan	Powell	1951-12-21 00:00:00	Morphine Sulfate	Other			Active				No Log Entry		2026-07-27 00:00:00
+9948	Michael	Press	1961-07-30 00:00:00	rash	Other	Allergy		Active				Felix M Ramirez	2020-11-03 00:00:00	2026-10-07 00:00:00
+10593	Geraldine	Price	1958-12-01 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2026-07-16 00:00:00
+13010	Maria	Prieto Alpizar	1963-08-17 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-08-10 00:00:00
+10043	Peri	Printz	1967-05-11 00:00:00	rash	Other	Allergy	High	Active				No Log Entry		2023-10-06 00:00:00
+10043	Peri	Printz	1967-05-11 00:00:00	rash	Other	Allergy	Low	Active				No Log Entry		2023-10-06 00:00:00
+16809	Angela	Profera	1958-10-04 00:00:00	Codeine	Other			Active				No Log Entry		2024-06-05 00:00:00
+16610	Elias	Pumarada	1957-06-10 00:00:00	Iodine	Other			Active				No Log Entry		2025-11-06 00:00:00
+16610	Elias	Pumarada	1957-06-10 00:00:00	Penicillin G Procaine	Other			Active				No Log Entry		2025-11-06 00:00:00
+16466	Rosa	Quesada	1962-09-30 00:00:00	Egg/Pro	Other			Active				No Log Entry		2024-03-06 00:00:00
+16466	Rosa	Quesada	1962-09-30 00:00:00	Peanut Butter Flavor	Other			Active				No Log Entry		2024-03-06 00:00:00
+15995	Yuliany	Quesada	1974-12-26 00:00:00	rash	Other	Allergy	Low	Active				No Log Entry		2023-10-13 00:00:00
+17853	Maria	Quijada	1958-04-28 00:00:00	Penicillin	Other			Active				No Log Entry		2026-08-10 00:00:00
+15818	Elena	Quintana	1967-08-18 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-09-27 00:00:00
+16854	Ana	Quintero	1966-06-30 00:00:00	Latex	Other			Active				No Log Entry		2024-11-18 00:00:00
+15639	Magda	Quintero	1966-11-03 00:00:00	anaphylaxis	Other	Side Effects	High	Active				No Log Entry		2023-10-13 00:00:00
+15639	Magda	Quintero	1966-11-03 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2023-10-13 00:00:00
+10744	Brinder	Raford	1971-12-31 00:00:00	Clindamycin HCl	Other			Active				No Log Entry		2026-08-20 00:00:00
+10744	Brinder	Raford	1971-12-31 00:00:00	Doxycycline	Other			Active				No Log Entry		2026-08-20 00:00:00
+15711	Francisco	Ramirez	1948-10-10 00:00:00	anaphylaxis	Other	Allergy	High	Active				Odalys  Gonzalez	2023-05-18 00:00:00	2023-10-25 00:00:00
+16347	Maria	Ramirez	1966-03-06 00:00:00	Biaxin	Other			Active				No Log Entry		2025-03-05 00:00:00
+16347	Maria	Ramirez	1966-03-06 00:00:00	Latex	Other			Active				No Log Entry		2025-03-05 00:00:00
+17235	Margarita	Ramirez Ceballos	1952-01-28 00:00:00	Ciprofloxacin	Other			Active				No Log Entry		2025-08-06 00:00:00
+17235	Margarita	Ramirez Ceballos	1952-01-28 00:00:00	Sulfacet-R	Other			Active				No Log Entry		2025-08-06 00:00:00
+18126	Rolando	Ramirez Fernandez	1950-07-31 00:00:00	Shellfish-derived Products	Other			Active				No Log Entry		2025-12-10 00:00:00
+16945	Caridad	Ramos	1945-02-24 00:00:00	local anaesthetica	Other			Active				No Log Entry		2024-09-18 00:00:00
+16945	Caridad	Ramos	1945-02-24 00:00:00	metroNIDAZOLE	Other			Active				No Log Entry		2024-09-18 00:00:00
+16945	Caridad	Ramos	1945-02-24 00:00:00	PHENobarbital	Other			Active				No Log Entry		2024-09-18 00:00:00
+16945	Caridad	Ramos	1945-02-24 00:00:00	Plavix	Other			Active				No Log Entry		2024-09-18 00:00:00
+13574	Gisela	Ramos	1952-08-10 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-02-04 00:00:00
+16507	JUANY	RAMOS	1967-03-19 00:00:00	Anesthesia S/I-40	Other			Active				No Log Entry		2024-03-08 00:00:00
+16507	JUANY	RAMOS	1967-03-19 00:00:00	Kiwi	Other			Active				No Log Entry		2024-03-08 00:00:00
+16507	JUANY	RAMOS	1967-03-19 00:00:00	Pina Colada Flavor	Other			Active				No Log Entry		2024-03-08 00:00:00
+17308	Eladio	Ramos Hernandez	1960-04-27 00:00:00	Tetanus Toxoid Adsorbed	Other			Active				No Log Entry		2025-05-12 00:00:00
+15773	Maria	Ramos Morejon	1966-07-17 00:00:00	anaphylaxis	Other	Allergy	High	Active				Madelaine  Diaz	2023-08-14 00:00:00	2023-11-03 00:00:00
+15773	Maria	Ramos Morejon	1966-07-17 00:00:00	anaphylaxis	Other	Side Effects	High	Active				Madelaine  Diaz	2023-08-14 00:00:00	2023-11-03 00:00:00
+15773	Maria	Ramos Morejon	1966-07-17 00:00:00	hives	Other	Allergy	High	Active				Madelaine  Diaz	2023-08-14 00:00:00	2023-11-03 00:00:00
+18365	Leonor	Ramos Perdomo	1973-11-29 00:00:00	Gabapentin	Other	Allergy		Active				No Log Entry		2026-06-01 00:00:00
+18365	Leonor	Ramos Perdomo	1973-11-29 00:00:00	penicillAMINE	Other			Active				No Log Entry		2026-06-01 00:00:00
+15423	Danyell	Ramsay	1984-05-14 00:00:00	Shellfish-derived Products	Other			Active				No Log Entry		2023-04-19 00:00:00
+16116	Diane	Ranallo	1951-05-19 00:00:00	Biaxin	Other			Active				No Log Entry		2023-11-10 00:00:00
+15279	Yailyn	Ravelo	1983-10-03 00:00:00	anaphylaxis	Other	Allergy	High	Active				Odalys  Gonzalez	2023-04-05 00:00:00	2023-08-16 00:00:00
+18089	Eric	Reid	1977-04-03 00:00:00	Shellfish-derived Products	Other			Active				No Log Entry		2025-08-21 00:00:00
+18022	Rafaela	Reina Valdes	1964-12-22 00:00:00	Penicillin	Other			Active				No Log Entry		2025-09-17 00:00:00
+10266	Amparo	Restrepo De Navarrete	1936-10-17 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-02-15 00:00:00
+16327	Ana	Rey	1969-07-27 00:00:00	stomach upset	Other	Side Effects	High	Active				No Log Entry		2023-10-25 00:00:00
+17297	Fernando	Reyes	1963-09-15 00:00:00	Iodine	Other			Active				No Log Entry		2025-01-06 00:00:00
+16543	WALQUIRIS	REYES	1950-04-28 00:00:00	rash	Other	Side Effects	High	Active				No Log Entry		2024-08-21 00:00:00
+17711	Milton	Reyes Dela Vega	1957-07-04 00:00:00	Aspirin	Other	Allergy		Active				No Log Entry		2025-08-07 00:00:00
+13157	Vivian	Reyes Fonte	1972-08-28 00:00:00	anaphylaxis	Other	Allergy	High	Active				Jenny  Cordero	2025-02-13 00:00:00	2025-11-12 00:00:00
+14602	Ileana	Reyes Montejo	1969-01-05 00:00:00	Penicillin	Other			Active				No Log Entry		2026-04-16 00:00:00
+17893	Karen	Reynolds	1963-01-16 00:00:00	Shellfish-derived Products	Other			Active				No Log Entry		2025-09-15 00:00:00
+9464	Julio	Reynoso	1964-08-23 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2025-09-26 00:00:00
+17638	Demetria	Richards Bell	1968-06-20 00:00:00	Potassium	Other			Active				No Log Entry		2025-10-02 00:00:00
+15629	Claudia	Rios	1971-05-04 00:00:00	Penicillin	Other			Active				No Log Entry		2023-05-03 00:00:00
+18259	Exglis	Rivas	1966-09-14 00:00:00	Iodine	Other			Active				No Log Entry		2025-12-22 00:00:00
+18259	Exglis	Rivas	1966-09-14 00:00:00	Latex	Other			Active				No Log Entry		2025-12-22 00:00:00
+16736	Maria	Rivera	1942-07-19 00:00:00	Penicillin	Other			Active				No Log Entry		2024-04-17 00:00:00
+15945	Reyna	Rivera Mas	1938-08-13 00:00:00	Penicillin	Other			Active				No Log Entry		2023-12-08 00:00:00
+10710	Barbara	Rivero	1954-01-18 00:00:00	ChlorproMAZINE	Other			Active				No Log Entry		2023-03-20 00:00:00
+10710	Barbara	Rivero	1954-01-18 00:00:00	Iodine	Other			Active				No Log Entry		2023-03-20 00:00:00
+17068	Gisela	RIZO	1965-09-11 00:00:00	Aspirin	Other			Active				No Log Entry		2025-02-20 00:00:00
+14505	Juan	Robaina	1970-10-26 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-07-23 00:00:00
+9704	Dale	Robinson	1962-04-27 00:00:00	Penicillin G Sodium	Other	Allergy	High	Active				No Log Entry		2026-05-27 00:00:00
+18164	Mary	Robinson	1967-12-13 00:00:00	Bactrim	Other	Allergy		Active				No Log Entry		2026-07-23 00:00:00
+18164	Mary	Robinson	1967-12-13 00:00:00	Sulfa Antibiotics	Other	Allergy		Active				No Log Entry		2026-07-23 00:00:00
+18164	Mary	Robinson	1967-12-13 00:00:00	Sulfacet-R	Other	Allergy		Active				No Log Entry		2026-07-23 00:00:00
+18489	Gypsy	Robles	1977-01-11 00:00:00	Codeine	Other	Allergy		Active				No Log Entry		2026-04-02 00:00:00
+13458	Alicia	Rodriguez	1945-12-16 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-06-21 00:00:00
+13458	Alicia	Rodriguez	1945-12-16 00:00:00	rash	Other	Allergy	High	Active				No Log Entry		2023-06-21 00:00:00
+11131	ANA	RODRIGUEZ	1979-12-16 00:00:00	Penicillin G Sodium	Other			Active				Liliam  Martinez	2021-05-20 00:00:00	2023-03-15 00:00:00
+17779	Anna	Rodriguez	1972-08-21 00:00:00	Naprosyn	Other			Active				No Log Entry		2025-07-22 00:00:00
+17779	Anna	Rodriguez	1972-08-21 00:00:00	Naproxen	Other			Active				No Log Entry		2025-07-22 00:00:00
+17118	Brismaida	Rodriguez	1969-11-08 00:00:00	Sulfacet-R	Other			Active				No Log Entry		2024-09-30 00:00:00
+11214	Carmen	Rodriguez	1953-01-03 00:00:00	hives	Other	Allergy	High	Active				Yadira  Leiva	2019-11-15 00:00:00	2023-05-08 00:00:00
+15591	Carmen	Rodriguez	1953-01-03 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-06-06 00:00:00
+15788	EVELYN	RODRIGUEZ	1999-11-05 00:00:00	hives	Other	Allergy	High	Active				No Log Entry		2023-06-09 00:00:00
+13223	Gloria	Rodriguez	1977-05-27 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-01-08 00:00:00
+15239	Jesus	Rodriguez	1990-05-29 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-06-27 00:00:00
+17207	Jorge	Rodriguez	1963-03-18 00:00:00	Levofloxacin	Other			Active				No Log Entry		2024-12-13 00:00:00
+16850	Jose	Rodriguez	1948-03-24 00:00:00	Iodine	Other			Active				No Log Entry		2026-01-16 00:00:00
+15092	Jose	Rodriguez	1945-05-01 00:00:00	anaphylaxis	Other	Allergy	High	Active				Erlix  Cepero	2022-12-06 00:00:00	2023-02-22 00:00:00
+18338	Joseph	Rodriguez	1968-01-23 00:00:00	Shellfish Protein-containing Drug Products	Other			Active				No Log Entry		2026-06-04 00:00:00
+10533	Juana	Rodriguez	1986-10-16 00:00:00	Azithromycin	Other			Active				No Log Entry		2026-03-19 00:00:00
+10759	Mabel	Rodriguez	1973-04-13 00:00:00	Gabapentin	Other			Active				No Log Entry		2026-07-30 00:00:00
+10759	Mabel	Rodriguez	1973-04-13 00:00:00	Tramadol HCl	Other			Active				No Log Entry		2026-07-30 00:00:00
+17936	Manuel	Rodriguez	1947-07-11 00:00:00	penicillAMINE	Other			Active				No Log Entry		2025-09-12 00:00:00
+17282	Maria	Rodriguez	1957-08-07 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2026-07-23 00:00:00
+17035	Milagros	Rodriguez	1963-01-05 00:00:00	Latex	Other			Active				No Log Entry		2026-06-22 00:00:00
+16123	Milagros	Rodriguez	1963-11-04 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-08-23 00:00:00
+11109	Orlando	Rodriguez	1962-08-15 00:00:00	hives	Other	Allergy	High	Active				ANA  PEREZ	2023-12-12 00:00:00	2026-07-23 00:00:00
+11297	Rafael	Rodriguez	1967-10-07 00:00:00	anaphylaxis	Other			Active				Mayda  Torres	2021-03-16 00:00:00	2026-08-05 00:00:00
+16933	Roger	Rodriguez	1941-07-02 00:00:00	Cortisone	Other			Active				No Log Entry		2024-08-23 00:00:00
+17343	Roxanna	Rodriguez	1970-11-22 00:00:00	Penicillin	Other			Active				Madelaine  Diaz	2024-11-04 00:00:00	2024-11-27 00:00:00
+17343	Roxanna	Rodriguez	1970-11-22 00:00:00	Sulf-10	Other			Active				Madelaine  Diaz	2024-11-04 00:00:00	2024-11-27 00:00:00
+16045	Sonia Mercedes	Rodriguez	1959-05-08 00:00:00	dizziness	Other	Side Effects	High	Active				No Log Entry		2023-07-21 00:00:00
+15510	Xochilt	Rodriguez	1983-04-14 00:00:00	anaphylaxis	Other	Side Effects	High	Active				No Log Entry		2023-03-06 00:00:00
+9892	Sabina	Rodriguez Cabrera	1941-08-29 00:00:00	Rocephin	Other			Active				No Log Entry		2024-03-07 00:00:00
+16960	Edel	Rodriguez Cordero	1973-09-30 00:00:00	Iodine	Other			Active				No Log Entry		2026-01-29 00:00:00
+16960	Edel	Rodriguez Cordero	1973-09-30 00:00:00	Shellfish Protein-containing Drug Products	Other			Active				No Log Entry		2026-01-29 00:00:00
+12939	Luis	Rodriguez Garcia	1964-07-02 00:00:00	anaphylaxis	Other	Allergy	High	Active				Madelaine  Diaz	2023-04-12 00:00:00	2025-08-28 00:00:00
+17670	Martha	Rodriguez Machado	1948-07-29 00:00:00	Codeine	Other	Allergy		Active				No Log Entry		2025-09-24 00:00:00
+17670	Martha	Rodriguez Machado	1948-07-29 00:00:00	Latex	Other	Allergy		Active				No Log Entry		2025-09-24 00:00:00
+15849	Miriam	Rodriguez Medina	1965-01-30 00:00:00	Penicillin	Other			Active				No Log Entry		2026-07-22 00:00:00
+12278	Sonia	Rodriguez Moynelo	1974-02-01 00:00:00	anaphylaxis	Other	Allergy	High	Active				Thalia  Fontirroche	2020-10-29 00:00:00	2026-07-27 00:00:00
+15336	LUCIA	RODRIGUEZ PEREZ	1955-07-06 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-03-15 00:00:00
+18159	Mirta	Rodriguez Serrano	1951-07-29 00:00:00	Aminophylline	Other			Active				No Log Entry		2026-01-22 00:00:00
+18159	Mirta	Rodriguez Serrano	1951-07-29 00:00:00	Thimerosal	Other			Active				No Log Entry		2026-01-22 00:00:00
+13287	Betty	Rogers	1937-08-20 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-03-24 00:00:00
+16018	Aurora	Rojas Rodriguez	1946-01-10 00:00:00	anaphylaxis	Other	Allergy	High	Active				Veronica  Gotera	2024-04-04 00:00:00	2024-09-17 00:00:00
+9768	Peter	Roland	1951-08-14 00:00:00	Iodine	Other			Active				Felix M Ramirez	2022-06-01 00:00:00	2026-07-22 00:00:00
+9768	Peter	Roland	1951-08-14 00:00:00	Penicillin G Sodium	Other			Active				Felix M Ramirez	2022-06-01 00:00:00	2026-07-22 00:00:00
+9768	Peter	Roland	1951-08-14 00:00:00	Valium	Other			Active				Felix M Ramirez	2022-06-01 00:00:00	2026-07-22 00:00:00
+18266	Angel	Roman	1947-08-20 00:00:00	Penicillin	Other	Allergy		Active				No Log Entry		2026-07-09 00:00:00
+17726	Joel	Roman	1980-04-28 00:00:00	Compazine	Other			Active				No Log Entry		2025-08-29 00:00:00
+17726	Joel	Roman	1980-04-28 00:00:00	Penicillin	Other			Active				No Log Entry		2025-08-29 00:00:00
+11674	KARIM	ROMAN	1978-11-21 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-03-16 00:00:00
+16020	Mercedes	Romaris	1962-09-24 00:00:00	Iodine	Other			Active				No Log Entry		2025-10-29 00:00:00
+16375	Zoila	Romeo	1953-09-19 00:00:00	Aspirin	Other			Active				No Log Entry		2024-03-28 00:00:00
+14699	Maria	Romero	1945-12-05 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-03-14 00:00:00
+15282	Tomas	Roque	1952-06-20 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-05-27 00:00:00
+16606	Hipolita	Rosario	1957-01-30 00:00:00	Codeine Phosphate	Other			Active				No Log Entry		2024-08-27 00:00:00
+15663	Maria	Rosello	1939-01-06 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-04-28 00:00:00
+10718	Mary	Roseman	1959-03-13 00:00:00	Penicillin G Sodium	Other			Active				Thalia  Fontirroche	2021-06-29 00:00:00	2023-08-02 00:00:00
+15701	Jose	Rozo	1958-02-04 00:00:00	Librax	Other			Active				No Log Entry		2023-03-24 00:00:00
+15701	Jose	Rozo	1958-02-04 00:00:00	Librium	Other			Active				No Log Entry		2023-03-24 00:00:00
+17233	JUAN	RUBI	1952-04-21 00:00:00	Penicillin	Other			Active				No Log Entry		2024-11-27 00:00:00
+17369	Ondina	Ruiz	1960-10-10 00:00:00	Keflex	Other			Active				No Log Entry		2024-10-29 00:00:00
+17369	Ondina	Ruiz	1960-10-10 00:00:00	Penicillin	Other			Active				No Log Entry		2024-10-29 00:00:00
+10717	Antonio	Ruiz Gonzalez	1960-06-13 00:00:00	anaphylaxis	Other	Allergy	High	Active				Diana  Gonzalez	2022-01-31 00:00:00	2026-06-23 00:00:00
+10679	Michael	Sacks	1960-02-23 00:00:00	Apricot Flavor	Other			Active				No Log Entry		2025-04-22 00:00:00
+10679	Michael	Sacks	1960-02-23 00:00:00	Flexeril	Other			Active				No Log Entry		2025-04-22 00:00:00
+10679	Michael	Sacks	1960-02-23 00:00:00	Naproxen	Other			Active				No Log Entry		2025-04-22 00:00:00
+10679	Michael	Sacks	1960-02-23 00:00:00	Penicillin	Other			Active				No Log Entry		2025-04-22 00:00:00
+10679	Michael	Sacks	1960-02-23 00:00:00	Penicillin G Procaine	Other			Active				No Log Entry		2025-04-22 00:00:00
+9168	Alma	Saez	1977-12-08 00:00:00	Ibuprofen	Other			Active				No Log Entry		2026-07-16 00:00:00
+10507	William	Saez	1966-12-02 00:00:00	Lisinopril	Other			Active				Mayda  Torres	2021-06-30 00:00:00	2026-07-30 00:00:00
+17895	Lindaura	Salazar	1940-10-20 00:00:00	Clarithromycin	Other			Active				No Log Entry		2025-09-10 00:00:00
+15442	Luis	Salazar	1962-11-26 00:00:00	Penicillin	Other			Active				No Log Entry		2026-07-30 00:00:00
+9232	Maria	Salazar	1959-06-02 00:00:00	Codeine Sulfate	Other			Active				No Log Entry		2026-04-16 00:00:00
+15038	Marisel	Salazar	1965-03-01 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-07-30 00:00:00
+17816	Lismey	Salazar Guevara	1986-01-08 00:00:00	Penicillamine	Other			Active				No Log Entry		2025-09-25 00:00:00
+15227	Fanny	Salcedo Perez	1967-02-18 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2024-05-15 00:00:00
+15520	Yrma	Saldana	1957-01-28 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2026-06-18 00:00:00
+18264	Iliana	Sanabria Martinez	1955-11-06 00:00:00	Diclofenac	Other			Active				No Log Entry		2026-02-17 00:00:00
+15315	Diana	Sanchez	1965-04-23 00:00:00	Cortisone	Other			Active				No Log Entry		2023-02-24 00:00:00
+15586	Eduardo	Sanchez	1955-03-04 00:00:00	anaphylaxis	Other	Allergy	High	Active				No Log Entry		2023-02-15 00:00:00
+17304	HILDA	SANCHEZ	1942-06-12 00:00:00	Aspirin	Other	Allergy		Active				No Log Entry		2025-04-09 00:00:00
+16121	Ingrid	Sanchez	1987-08-23 00:00:00	Alupent	Other			Active				No Log Entry		2023-11-08 00:00:00
+16121	Ingrid	Sanchez	1987-08-23 00:00:00	Hydrocodone	Other			Active				No Log Entry		2023-11-08 00:00:00
