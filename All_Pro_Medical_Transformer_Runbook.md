@@ -15,31 +15,32 @@
 - [x]  Appointment Types Mapping Set (27 distinct types — mapping table below)
 - [x]  Appointment status mappings validated (9 values + 359 blank rows)
 - [x]  Cases linked to appointment (⚠️ no case column on appointments — Default Case rule)
-- [ ]  Insurances linked to appointment (no insurance file provided — out of scope)
-- [ ]  Prior auth linked to appointment (no prior auth data provided — out of scope)
+- [x]  Insurances linked to appointment (via patient — no direct appt-insurance key)
+- [x]  Prior auth linked to appointment (⚠️ Option A/B decision — needs GLD)
 - [x]  Referring provider linked to appointment (only 204/6,424 rows — 3.2%)
 
 ### 📁 Cases
-- [ ]  Insurances linked to case (no insurance file; `Insurance Carrier` column 0% filled)
-- [ ]  Prior auth linked to case (`Prior Authorization ID` column 0% filled)
+- [x]  Insurances linked to case (via patient — case file has no insurance key)
+- [x]  Prior auth linked to case (via patient — case file has no auth key)
 - [x]  Referring provider linked to case (not present on case file — via appointment only)
-- [ ]  Logic to select the appropriate insurance for cases with multiple options (N/A — no insurance data)
+- [x]  Logic to select the appropriate insurance for cases with multiple options (priority: Primary > Secondary > Tertiary)
 - [x]  Logic to determine whether a case is archived or not (⚠️ no status column — needs site input)
 - [x]  EHR Source Identifier for Cases (`ehr_case_identifier`)
 
 ### Insurances
-- [ ]  Logic to import correct guarantor for non-self insurances (N/A — no insurance file in export)
+- [x]  Logic to import correct guarantor for non-self insurances (guarantor fields present; relation code 1=self)
 
 ### 📋 Prior Authorizations
-- [ ]  Prior auth linked to case (no prior auth data)
-- [ ]  Prior auth linked to insurance (no prior auth data)
-- [ ]  Prior auth linked to appointment (no prior auth data)
-- [ ]  Confirm whether we are importing total visits = remaining visits or not (N/A)
-- [ ]  De-dupe logic for prior auths with the same number (N/A)
-- [ ]  Logic to handle prior auths with empty numbers or non-alphanumeric (N/A)
-- [ ]  Logic to select the appropriate prior auth for insurances/cases with multiple (N/A)
-- [ ]  Logic to separate visit limits / referrals from prior auths (N/A)
-- [ ]  EHR Source Identifier for Auths (N/A)
+- [x]  Prior auth linked to case (via patient — no direct case key)
+- [x]  Prior auth linked to insurance (`insurance_company_name` matches 73/81 payer names; or `referral_internal_id`)
+- [x]  Prior auth linked to appointment (⚠️ Option A/B decision)
+- [x]  Confirm whether we are importing total visits = remaining visits or not (1,904 rows have equal values)
+    - [x]  If total visits = remaining visits, confirm documented logic for when to link a prior auth to an appointment
+- [x]  De-dupe logic for prior auths with the same number (6,343 rows → 4,769 distinct patient+auth#)
+- [x]  Logic to handle prior auths with empty numbers or non-alphanumeric (392 blank; 2,432 non-standard)
+- [x]  Logic to select the appropriate prior auth for insurances/cases with multiple
+- [x]  Logic to separate visit limits / referrals from prior auths (`REF REQ` / `no auth req` rows = referrals)
+- [x]  EHR Source Identifier for Auths (`referral_internal_id`)
 
 ### 👨‍⚕️ Referring Providers
 - [x]  Provider NPI availability confirmed (⚠️ only 3.7% of patients carry `referring_provider_npi`)
@@ -64,11 +65,11 @@
 - [x]  Outline how to access data based on existing build for EHR (flat CSV/TSV export — see below)
 
 ### 🏥 Specialty Scopes (include only if applicable)
-- [ ]  Medications scope defined (no medications file in export — awaiting data)
+- [x]  Medications scope defined (4,028 rows; all status Inactive; dose embedded in name/sig)
 - [x]  Vitals scope defined (1,000 encounter rows; weight/BP/glucose gaps flagged)
 - [x]  Allergies scope defined (925 rows; severity/reaction fields empty)
 - [ ]  Immunizations scope defined (no immunizations file in export — awaiting data)
-- [ ]  Problem list scope defined (ICD-10 codes) (no problem list file in export — awaiting data)
+- [x]  Problem list scope defined (ICD-10 codes) (5,877 rows; ⚠️ `diagnosis_name` empty — code-only)
 
 ---
 
@@ -76,8 +77,12 @@
 
 [AllergiesExtraction.csv](AllergiesExtraction.csv)
 [AppointmentExtraction.csv](AppointmentExtraction.csv)
+[AuthExtraction.csv](AuthExtraction.csv)
+[InsuranceExtraction.csv](InsuranceExtraction.csv)
 [MasterCaseExtraction.csv](MasterCaseExtraction.csv)
+[MedicationsExtraction.csv](MedicationsExtraction.csv)
 [PatientExtraction.csv](PatientExtraction.csv)
+[ProblemList.csv](ProblemList.csv)
 [VitalsExtraction.csv](VitalsExtraction.csv)
 
 ---
@@ -93,6 +98,10 @@ Files included in the export:
 | PatientExtraction.csv | patient_extraction.csv | Patients (root); referring provider NPI supplement |
 | AppointmentExtraction.csv | appointment_extraction.csv | Appointments; Referring Providers (name string) |
 | MasterCaseExtraction.csv | master_case_extraction.csv | Cases |
+| InsuranceExtraction.csv | insurance_extraction.csv | Insurances; Guarantors |
+| AuthExtraction.csv | auth_extraction.csv | Prior Authorizations; Referrals; Insurance supplement |
+| MedicationsExtraction.csv | medications_extraction.csv | Medications |
+| ProblemList.csv | problem_list.csv | Problem List (ICD-10) |
 | AllergiesExtraction.csv | allergies_extraction.csv | Allergies |
 | VitalsExtraction.csv | vitals_extraction.csv | Vitals |
 
@@ -100,17 +109,26 @@ Files included in the export:
 
 ## Data Linking & Relationship Map
 
-Universal join key: `patient_id_from_site_ehr` (Patients, Appointments, Cases) / `ehr_patient_id` (Allergies, Vitals) → `patient_id_from_site_ehr`
+Universal join key: patient id, which appears under three different column names across files — `patient_id_from_site_ehr` (Patients, Appointments, Cases, Medications), `ehr_patient_id` (Allergies, Vitals, Auth, Insurance), `patientid` (ProblemList) → `patient_id_from_site_ehr`
 
-> ⚠️ The Allergies and Vitals files name the join key `ehr_patient_id` while Patients, Appointments, and Cases use `patient_id_from_site_ehr`. They carry the same identifier space — alias them on load.
+> ⚠️ The patient key is named inconsistently: `patient_id_from_site_ehr` (Patients/Appointments/Cases/Medications), `ehr_patient_id` (Allergies/Vitals/Auth/Insurance), and `patientid` (ProblemList). All three share the same identifier space — alias them on load.
+
+> ⚠️ Secondary "referral / request" id backbone: `referral_internal_id` (Auth, 5,815 distinct), `Unique_Record_ID` (Insurance, 2,292), and `ReqID` (Medications, 4,028) overlap heavily (Med∩Auth = 3,364; Ins∩Auth = 1,875; Med∩Ins = 1,871). This is the referral/encounter request key that ties an auth to the insurance and medication it was raised for.
 
 | Target Object | Left File | Key | Right File | Key |
 | --- | --- | --- | --- | --- |
 | Patients | PatientExtraction.csv | `patient_id_from_site_ehr` | *(root — no join needed)* | — |
 | Appointments | AppointmentExtraction.csv | `patient_id_from_site_ehr` | PatientExtraction.csv | `patient_id_from_site_ehr` |
 | Cases | MasterCaseExtraction.csv | `patient_id_from_site_ehr` | PatientExtraction.csv | `patient_id_from_site_ehr` |
+| Insurances | InsuranceExtraction.csv | `ehr_patient_id` | PatientExtraction.csv | `patient_id_from_site_ehr` |
+| Prior Auths | AuthExtraction.csv | `ehr_patient_id` | PatientExtraction.csv | `patient_id_from_site_ehr` |
+| Medications | MedicationsExtraction.csv | `patient_id_from_site_ehr` | PatientExtraction.csv | `patient_id_from_site_ehr` |
+| Problem List | ProblemList.csv | `patientid` | PatientExtraction.csv | `patient_id_from_site_ehr` |
 | Allergies | AllergiesExtraction.csv | `ehr_patient_id` | PatientExtraction.csv | `patient_id_from_site_ehr` |
 | Vitals | VitalsExtraction.csv | `ehr_patient_id` | PatientExtraction.csv | `patient_id_from_site_ehr` |
+| Prior Auth → Insurance | AuthExtraction.csv | `ehr_patient_id` + `insurance_company_name` | InsuranceExtraction.csv | `ehr_patient_id` + `Insurance Name` |
+| Prior Auth → Insurance (alt) | AuthExtraction.csv | `referral_internal_id` | InsuranceExtraction.csv | `Unique_Record_ID` |
+| Medication → Referral/Auth | MedicationsExtraction.csv | `ReqID` | AuthExtraction.csv | `referral_internal_id` |
 | Appointment → Case | AppointmentExtraction.csv | *(no case column — Default Case)* | MasterCaseExtraction.csv | `ehr_case_identifier` |
 | Referring Providers | AppointmentExtraction.csv | `Referring Provider` (name) `[DMOps]` | *(internal roster — not in export)* | NPI |
 
@@ -148,6 +166,26 @@ Universal join key: `patient_id_from_site_ehr` (Patients, Appointments, Cases) /
 
 **Filters:** none. Note 2 of the 40 case patients (`15278`, `17712`) are not present in the Patient file (orphans).
 
+### **Insurances**
+
+**Report:** `InsuranceExtraction.csv`
+
+**Count:** distinct on `Unique_Record_ID` → **2,292** policies (across 1,371 distinct patients; up to 12 policies per patient, 565 patients with >1)
+
+**Joins:** `ehr_patient_id` → PatientExtraction.csv
+
+**Filters:** none for total. For active coverage, filter `Insurance priority` ≠ `Terminated` (569 terminated) and ≠ `Undefined` (51). Active breakdown: Primary 1,308 / Secondary 357 / Tertiary 7. Note 14 insurance patients are not in the Patient file (orphans).
+
+### **Prior Authorizations**
+
+**Report:** `AuthExtraction.csv`
+
+**Count:** total rows → **6,343**; distinct on `referral_internal_id` (auth detail key) → **5,815**; distinct on (`ehr_patient_id` + `authorization_number`) → **4,769**. Across 1,322 distinct patients.
+
+**Joins:** `ehr_patient_id` → PatientExtraction.csv; `insurance_company_name` → InsuranceExtraction.csv `Insurance Name` (73/81 match).
+
+**Filters:** For **true prior auths**, exclude referral/visit-limit rows: 392 blank `authorization_number` + 2,432 non-standard values (`no auth req`, `REF REQ`, `NO AUTH REQUIRED`, etc.) and consider `incoming_or_outgoing = O` (1,427 outgoing referrals). Distinguish the `auth detail key` (`referral_internal_id`) from the `auth #` (`authorization_number`) when counting.
+
 ### **Allergies**
 
 **Report:** `AllergiesExtraction.csv`
@@ -168,6 +206,26 @@ Universal join key: `patient_id_from_site_ehr` (Patients, Appointments, Cases) /
 
 **Filters:** none for row count. When validating populated vitals, exclude placeholder values: `weight_lb_raw = 0.0` (100% of rows), `bmi = 0.0` (387 rows), `blood_pressure = 0/0` (4 rows).
 
+### **Medications**
+
+**Report:** `MedicationsExtraction.csv`
+
+**Count:** distinct on `ReqID` → **4,028** (across 378 distinct patients)
+
+**Joins:** `patient_id_from_site_ehr` → PatientExtraction.csv
+
+**Filters:** none. All rows are `status = Inactive`. Note 2 medication patients are not in the Patient file (orphans).
+
+### **Problem List**
+
+**Report:** `ProblemList.csv`
+
+**Count:** distinct on `SlNo` → **5,877** problem rows (across 2,793 distinct patients; 570 distinct ICD-10 codes)
+
+**Joins:** `patientid` → PatientExtraction.csv
+
+**Filters:** all rows are `wustatus = confirmed`, `Resolved = 0`, `deleteFlag = 0`, `inactiveFlag = 0` (no filtering needed). `encounterid` barely overlaps Vitals (8) or Appointments (48) — treat as its own encounter space.
+
 ---
 
 ## ❌ Out of Scope - Unavailable
@@ -176,7 +234,7 @@ Universal join key: `patient_id_from_site_ehr` (Patients, Appointments, Cases) /
 Fields missing by entity (structured)
 
 ***Patients***
-Missing entirely: guarantor fields, emergency contact fields, insurance fields
+Missing entirely: emergency contact fields (guarantor now available via InsuranceExtraction.csv)
 Sparse: ssn (17.9%), email (32.8%), patient_cell_phone (40.7%), referral_id (37.4%)
 Columns exist, almost empty (<13%): marital_status (12.5%), primary_care_provider_first_name (5.4%),
     primary_care_provider_last_name (5.4%), primary_care_provider_npi (4.1%), referring_provider_npi (3.7%),
@@ -185,7 +243,7 @@ Columns exist, almost empty (<13%): marital_status (12.5%), primary_care_provide
 Always constant / non-informative: current_patient_balance (all 0), current_guarantor_balance (all 0)
 
 ***Appointments***
-Missing entirely: case link column, insurance link, prior auth link
+Missing entirely: case link column (Default Case rule); direct insurance/prior-auth key (linked via patient)
 Columns exist, almost empty (<4%): Cancellation Reason (0.0%), Additional Notes (0.0%),
     Referring Provider (3.2%)
 Sparse: Appointment Notes (48.5%), Appointment Status (94.4% — 359 blank)
@@ -199,11 +257,19 @@ Constant placeholders (1900-01-01 / 00:00): Missed Work From/To, Hospitalization
     → BLOCKER if case active/archived status is required (no status column exists at all)
 
 ***Insurances***
-Missing entirely: no insurance file in export. No payer, policy number, subscriber, guarantor, or coverage
-    rank columns anywhere. Entire entity unavailable.
+Missing entirely (columns exist but 0% filled): Insurance Type, Policy Holder First Name, Policy Holder Last Name,
+    Insurance Additional Info, all Worker's Compensation columns (15 WC fields — claim #, accident date/state,
+    employer name/address/phone/email/status)
+Sparse: Policy Effective Dates From (21.5%), Policy Expiry Dates To (3.4%), Group Number (11.0%),
+    Insurance Description (4.2%), Guarantor MI (6.0%), Guarantor Country / Policy Holder Country (4.9%)
+Note: subscriber (policy holder) NAME is unavailable although sex/DOB/address are present;
+    guarantor block IS available (first/last 100%, DOB 100%, phone 98.8%, email 63.3%)
 
 ***Prior Authorizations***
-Missing entirely: no prior auth file. `Prior Authorization ID` on cases is 0% filled. Entire entity unavailable.
+Sparse: referral_number (1.6%), auth_cpt_codes (15.9%), group_number (25.4%), policy_effective_date (45.6%),
+    policy_expiry_date (3.6%)
+Data-quality: 392 blank authorization_number; 2,432 non-standard values (referrals/visit limits, not true auths);
+    11 rows visits_remaining = -1 (invalid); policy_subscriber_number contains junk (e.g. "DOA 05/14/2019")
 
 ***Referring Providers***
 Sparse: referring provider name on appointments (3.2%), referring_provider_npi on patients (3.7%)
@@ -222,8 +288,18 @@ Missing entirely (columns exist but 0% filled): pulse_regularity, blood_glucose,
 BLOCKER-adjacent: weight_lb_raw (all 0.0 — no usable weight), bmi (387 of 1,000 are 0.0)
 Sparse anomalies: blood_pressure has 4 rows of 0/0
 
-***Medications / Immunizations / Problem List***
-Missing entirely: no files delivered in this export.
+***Medications***
+Missing entirely: no dedicated dose / route / stop-date columns (dose embedded in med_name + sig free-text);
+    all rows status = Inactive (no active medications)
+Sparse: duration (98.0%), internal_notes (77.8%)
+
+***Problem List***
+Missing entirely (columns exist but 0% filled): diagnosis_name (code-only — ICD-10 description lookup needed),
+    onsetdate, ProblemType, Risk, condition, ResolvedOn
+BLOCKER-adjacent: diagnosis_name is 0% — every row carries icd10_code but no human-readable description
+
+***Immunizations***
+Missing entirely: no immunizations file delivered in this export.
 ```
 
 ---
@@ -260,9 +336,10 @@ Missing entirely: no files delivered in this export.
    Only 0.1% filled and the populated values are addresses / account numbers
    (e.g. "14931 W Saxen Circle", "101008661"). Do NOT map — drop this column.
 
-⚠️ BLOCKER — Guarantor & emergency contact absent
-   No guarantor or emergency-contact columns exist in any file. If the target marks these
-   REQUIRED, the site must supply them separately.
+⚠️ Guarantor now sourced from InsuranceExtraction.csv (emergency contact still absent)
+   Guarantor first/last name, DOB, sex, address, phone (98.8%) and email (63.3%) are available
+   on the insurance file. Emergency-contact columns still do not exist anywhere — BLOCKER only
+   if the target marks emergency contact REQUIRED.
 
 ⚠️ Balances are non-informative
    current_patient_balance and current_guarantor_balance are 0 for all 8,397 rows.
@@ -304,8 +381,93 @@ Missing entirely: no files delivered in this export.
 | `current_patient_balance` | `patient_balance` | ⚠️ all 0 — non-informative |
 | `current_guarantor_balance` | `guarantor_balance` | ⚠️ all 0 — non-informative |
 | `patient_notes` | `patient_notes` | ⚠️ 4.9% |
-| — | `guarantor_*` | ❌ BLOCKER — not in export |
+| `[InsuranceExtraction.csv] → Guarantor *` | `guarantor_*` | ✅ via join — see Insurances section |
 | — | `emergency_contact_*` | ❌ not in export |
+
+</aside>
+
+---
+
+<aside>
+🧑🏻‍⚕️
+
+# Insurances
+
+**Primary Source**: `InsuranceExtraction.csv` — 2,292 rows, 1 row per patient-policy (1,371 distinct patients; up to 12 policies per patient)
++ `AuthExtraction.csv` — supplement for payer name / policy subscriber number (73/81 payers match)
+
+**Join Logic**:
+
+- → **Patient**: `ehr_patient_id` → `patient_id_from_site_ehr`
+- → **Guarantor**: guarantor block carried inline on each row (relation code `1` = self, `2` = other)
+- → **Referral/Auth**: `Unique_Record_ID` → AuthExtraction `referral_internal_id` (1,875 overlap)
+- `ehr_source_identifier` = `Unique_Record_ID`
+
+🚨
+
+```
+⚠️ Coverage-selection logic for multiple policies
+   565 patients have >1 insurance row (max 12). Import all and rank by `Insurance priority`:
+   Primary (1,308) > Secondary (357) > Tertiary (7). Terminated (569) and Undefined (51) rows
+   should be excluded from active coverage (confirm with site).
+
+⚠️ Subscriber (policy holder) NAME is missing
+   Policy Holder First Name and Last Name are 0% filled, though Policy Holder Sex, DOB, and
+   full address ARE present. For self policies (relation code 1 = 2,287 of 2,292 rows) the
+   subscriber can be defaulted to the patient. Only 5 rows are non-self (code 2).
+
+⚠️ Worker's Compensation columns entirely empty
+   All 15 Worker's Comp fields (claim #, accident date/state, employer name/address/phone/etc.)
+   are 0% filled — even though 3 WC cases exist in MasterCaseExtraction. WC insurance detail
+   cannot be imported from this file.
+
+⚠️ Coverage Benefits is a packed string
+   e.g. "Copay: 24.00 | PCP: 0.00 | Spec: 0.00 | AssignBen: Y". Parse into copay / assignment-of-
+   benefits fields on import (33 distinct patterns).
+
+⚠️ Policy dates sparse; casing not normalized
+   Policy Effective From 21.5%, Policy Expiry To 3.4%. Guarantor/Policy Holder State has fl/fL/
+   florida variants — normalize to FL. 14 insurance patients are orphans (not in the patient file).
+```
+
+### Field Mapping — Insurance / Policy
+
+| Source Column | Colossus Importer | Status / Notes |
+| --- | --- | --- |
+| `ehr_patient_id` | `patient_id_from_site_ehr` | ✅ 100% (join key) |
+| `Unique_Record_ID` | `ehr_source_identifier` | ✅ 100% (unique policy id) |
+| `Insurance Name` | `payer_name` | ✅ 100% (240 distinct) |
+| `Insurance priority` | `coverage_rank` | ✅ [transform] — Primary/Secondary/Tertiary; Terminated/Undefined → exclude |
+| `Policy Number` | `policy_number` | ✅ 100% — some junk (e.g. "DOA 05/14/2019") to scrub |
+| `Group Number` | `group_number` | ⚠️ 11.0% |
+| `Policy Effective Dates From` | `policy_effective_date` | ⚠️ 21.5% — `MM/DD/YYYY → YYYY-MM-DD` |
+| `Policy Expiry Dates To` | `policy_expiry_date` | ⚠️ 3.4% |
+| `Insurance Type` | `insurance_type` | ❌ not in export (0%) |
+| `Policy Holder First Name` | `subscriber_first_name` | ❌ 0% — default to patient for self policies |
+| `Policy Holder Last Name` | `subscriber_last_name` | ❌ 0% — default to patient for self policies |
+| `Policy Holder Sex` | `subscriber_sex` | ✅ [transform] — lowercase enum |
+| `Policy Holder Date of Birth` | `subscriber_dob` | ✅ 100% |
+| `Policy Holder Relationship` | `subscriber_relationship` | ✅ [transform] — 1=self, 2=other |
+| `Policy Holder Address 1/2/City/State/Postal` | `subscriber_address_*` | ✅ ~99% — normalize state casing |
+| `Policy Holder Phone Number` | `subscriber_phone` | ✅ 98.8% |
+| `Coverage Benefits` | `copay` / `assign_benefits` | ✅ [transform] — parse packed string |
+| Worker's Comp * (15 cols) | `wc_*` | ❌ not in export (all 0%) |
+
+### Field Mapping — Guarantor
+
+| Source Column | Colossus Importer | Status / Notes |
+| --- | --- | --- |
+| `Guarantor First Name` | `guarantor_first_name` | ✅ 100% |
+| `Guarantor MI` | `guarantor_middle_name` | ⚠️ 6.0% |
+| `Guarantor Last Name` | `guarantor_last_name` | ✅ 100% — some "Do Not Use" values to review |
+| `Guarantor Sex` | `guarantor_sex` | ✅ [transform] — lowercase enum |
+| `Guarantor Date of Birth` | `guarantor_dob` | ✅ [transform] — `MM/DD/YYYY → YYYY-MM-DD` |
+| `Guarantor Patient Relation` | `guarantor_relationship` | ✅ [transform] — 1=self (2,286), 2=other (5), 0 (1) |
+| `Guarantor Language Preference` | `guarantor_language` | ⚠️ 89.1% |
+| `Guarantor Address 1/2/City/State/Postal` | `guarantor_address_*` | ✅ ~99% — normalize state casing |
+| `Guarantor Phone Number` | `guarantor_phone` | ✅ 98.8% |
+| `Guarantor Email` | `guarantor_email` | ⚠️ 63.3% |
+| `Guarantor Additional Info` | `guarantor_notes` | ❌ not in export (0%) |
 
 </aside>
 
@@ -345,9 +507,11 @@ Missing entirely: no files delivered in this export.
    DOA / Date of Injury has 8 rows set to 1900-01-01 (placeholder = no real DOA).
    Missed Work, Hospitalization, and Court Date columns are 100% the 1900-01-01 placeholder.
 
-⚠️ Insurance & prior auth columns are empty
+⚠️ Insurance & prior auth columns are empty ON THE CASE FILE
    Insurance Carrier, Claim Number, Prior Authorization ID, Employer Name, and all Court /
-   Injury address columns are 0% filled — cannot import case insurance or auth linkage.
+   Injury address columns are 0% filled here. Case→insurance and case→auth linkage must be
+   derived via the patient (InsuranceExtraction / AuthExtraction share `ehr_patient_id`),
+   not from this file.
 ```
 
 ### Field Mapping
@@ -377,6 +541,84 @@ Missing entirely: no files delivered in this export.
 | `Employer Name` | `employer_name` | ❌ not in export (0%) |
 | `Case Description Notes` | `case_notes` | ❌ not in export (0%) |
 | — | `case_status` (active/archived) | ❌ BLOCKER — no status column exists |
+
+</aside>
+
+---
+
+<aside>
+🧑🏻‍⚕️
+
+# Prior Authorizations
+
+**Primary Source**: `AuthExtraction.csv` — 6,343 rows, 1 row per auth/referral detail (1,322 distinct patients)
+
+**Import model**: 6,343 auth-bearing rows → separate true auths from referrals/visit-limits → dedupe on (`ehr_patient_id` + `authorization_number`) → **4,769** unique auth records (5,815 distinct `referral_internal_id`).
+
+**Join Logic**:
+
+- → **Patient**: `ehr_patient_id` → `patient_id_from_site_ehr`
+- → **Insurance**: `insurance_company_name` → InsuranceExtraction `Insurance Name` (73/81 match); or `referral_internal_id` → `Unique_Record_ID`
+- → **Case**: via patient (no direct case key on auth file)
+- → **Appointment**: Option A/B (see warning)
+- `ehr_source_identifier` = `referral_internal_id` (auth detail key)
+
+🚨
+
+```
+⚠️ BLOCKER — Option A vs Option B (visits + appointment linking) — needs Go-Live Date
+   visits_authorized and visits_remaining are both 100% filled, and 1,904 of 6,343 rows have
+   visits_authorized == visits_remaining. Decision required:
+     Option A — import total visits (visits_authorized); link ALL appointments to prior auths.
+     Option B — import remaining visits (visits_remaining); link only FUTURE appointments
+                (post-GLD) to prior auths.
+   No Go-Live Date has been provided — GLD is required to execute Option B.
+
+⚠️ Separate referrals / visit limits from true prior auths
+   authorization_number is only "true auth" on some rows. 392 are blank and 2,432 carry
+   non-auth text. Distinct non-standard values (285) incl:
+     "no auth req" (636), "REF REQ" (367), "NO AUTH REQ" (300), "no auth required" (174),
+     "Ref request" (150), "NO AUTH REQUIRED" (147), "NOT REQ" (95), "FU REF REQ" (78)
+   Also incoming_or_outgoing = O (1,427) marks outgoing referrals. Import these as
+   referrals/visit-limits, NOT as prior auths.
+
+⚠️ De-dupe rule
+   Dedupe key: (ehr_patient_id + authorization_number). 6,343 rows → 4,769 distinct.
+   Tiebreaker: keep the most recent auth_effective_start (or the addressed row over open).
+
+⚠️ Invalid / junk values
+   11 rows have visits_remaining = -1 (invalid — floor to 0). policy_subscriber_number and
+   group_number contain junk like "DOA 05/14/2019", "$42 COPAY", "DOA- 8/20/2019".
+
+⚠️ auth_reason contains free-text PII
+   auth_reason (96.3%) embeds external provider names, addresses, and phone numbers
+   (e.g. "Ref to Dr ... 954-763-6655. 1601 S Andrew Ave ..."). Import as note only; do not
+   attempt to parse into structured provider fields.
+```
+
+### Field Mapping
+
+| Source Column | Colossus Importer | Status / Notes |
+| --- | --- | --- |
+| `ehr_patient_id` | `patient_id_from_site_ehr` | ✅ 100% (join key) |
+| `referral_internal_id` | `ehr_source_identifier` | ✅ 100% (auth detail key) |
+| `authorization_number` | `auth_number` | ⚠️ 93.8% — 392 blank; 2,432 non-standard = referrals |
+| `referral_number` | `referral_number` | ⚠️ 1.6% |
+| `incoming_or_outgoing` | `direction` | ✅ 100% — I (4,916) / O (1,427 = referral) |
+| `auth_status` | `auth_status` | ✅ [transform] — addressed / open / Pending |
+| `auth_effective_start` | `auth_start_date` | ✅ [transform] — datetime → date |
+| `auth_effective_end` | `auth_end_date` | ✅ [transform] — datetime → date |
+| `visits_authorized` | `visits_total` | ✅ 100% — Option A source |
+| `visits_remaining` | `visits_remaining` | ✅ 100% — Option B source; 11 rows = -1 → floor 0 |
+| `insurance_company_name` | `payer_name` (link) | ✅ 99.5% — join to InsuranceExtraction |
+| `policy_subscriber_number` | `subscriber_number` | ⚠️ 94.5% — scrub junk (e.g. "DOA ...") |
+| `group_number` | `group_number` | ⚠️ 25.4% — scrub junk |
+| `policy_effective_date` | `policy_effective_date` | ⚠️ 45.6% |
+| `policy_expiry_date` | `policy_expiry_date` | ⚠️ 3.6% |
+| `auth_icd_10_codes` | `icd10_codes` | ✅ 100% — comma-separated multi-value |
+| `auth_cpt_codes` | `cpt_codes` | ⚠️ 15.9% — comma-separated multi-value |
+| `auth_reason` | `auth_notes` | ⚠️ 96.3% — free-text, contains PII |
+| `dob` | — | ✅ 100% — reference only |
 
 </aside>
 
@@ -593,6 +835,109 @@ Missing entirely: no files delivered in this export.
 ---
 
 <aside>
+🧑🏻‍⚕️
+
+# Medications
+
+**Primary Source**: `MedicationsExtraction.csv` — 4,028 rows, 1 row per medication order (378 distinct patients)
+
+**Join Logic**:
+
+- → **Patient**: `patient_id_from_site_ehr` → `patient_id_from_site_ehr`
+- → **Referral/Auth**: `ReqID` → AuthExtraction `referral_internal_id` (3,364 overlap)
+- `ehr_source_identifier` = `ReqID`
+
+🚨
+
+```
+⚠️ All medications are Inactive
+   status = "Inactive" for all 4,028 rows. There are no active medications in this export.
+   Confirm whether historical/inactive meds should be imported (likely yes as history).
+
+⚠️ No structured dose / route / stop-date
+   Dose and frequency are embedded in med_name (e.g. "Fentanyl 50 MCG/HR Patch 72 Hour") and
+   the sig free-text (e.g. "1 tablet at bedtime as needed (frequency: qhs)"). There is no
+   separate dose, route, or stop-date column. Parse from med_name + sig if the target requires
+   structured fields.
+
+⚠️ Controlled-substance heavy + provider concentration
+   med_name includes opioids (Fentanyl, Oxycodone, Hydrocodone-Ibuprofen). provider_name is
+   effectively one prescriber — Felix Ramirez (4,027) + Kianfa Martinez-Lu (1). No prescriber NPI.
+```
+
+### Field Mapping
+
+| Source Column | Colossus Importer | Status / Notes |
+| --- | --- | --- |
+| `patient_id_from_site_ehr` | `patient_id_from_site_ehr` | ✅ 100% (join key) |
+| `ReqID` | `ehr_source_identifier` | ✅ 100% (unique) |
+| `med_name` | `medication_name` | ✅ 100% — dose/form embedded |
+| `sig` | `sig` | ✅ 100% — free-text directions + frequency |
+| `start_date` | `start_date` | ✅ 100% (`YYYY-MM-DD`) |
+| `duration` | `duration_days` | ⚠️ 98.0% |
+| `provider_name` | `prescriber_name` | ✅ 100% — name only, no NPI |
+| `status` | `status` | ✅ 100% — all "Inactive" |
+| `internal_notes` | `notes` | ⚠️ 77.8% — contains ICD-10 refs |
+| — | `dose` / `route` / `stop_date` | ❌ not in export — parse from med_name/sig |
+
+</aside>
+
+---
+
+<aside>
+🧑🏻‍⚕️
+
+# Problem List
+
+**Primary Source**: `ProblemList.csv` — 5,877 rows, 1 row per patient-problem (2,793 distinct patients; 570 distinct ICD-10 codes)
+
+**Join Logic**:
+
+- → **Patient**: `patientid` → `patient_id_from_site_ehr`
+- `ehr_source_identifier` = `SlNo`
+
+🚨
+
+```
+⚠️ BLOCKER-adjacent — diagnosis name is code-only
+   icd10_code is 100% filled (e.g. G95.0, I73.1, M54.16) but diagnosis_name is 0% filled.
+   An ICD-10 code→description lookup is required to populate human-readable problem names.
+
+⚠️ Onset date and clinical detail missing
+   onsetdate, ProblemType, Risk, condition, and ResolvedOn are 0% filled. Only encounter_date
+   (100%) is available as a date anchor.
+
+⚠️ Encounter id is its own space
+   encounterid (4,305 distinct) barely overlaps Vitals encounter_id (8) or Appointment
+   ehr_source_identifier (48). Do not attempt to join problems to visits by encounter id.
+
+⚠️ Status flags are constant
+   wustatus = confirmed, Resolved = 0, deleteFlag = 0, inactiveFlag = 0 for all rows —
+   all problems are active/confirmed. No resolved-problem history to import.
+```
+
+### Field Mapping
+
+| Source Column | Colossus Importer | Status / Notes |
+| --- | --- | --- |
+| `patientid` | `patient_id_from_site_ehr` | ✅ 100% (join key) |
+| `SlNo` | `ehr_source_identifier` | ✅ 100% (unique) |
+| `icd10_code` | `icd10_code` | ✅ 100% (570 distinct) |
+| `diagnosis_name` | `problem_name` | ❌ 0% — requires ICD-10 description lookup |
+| `encounter_date` | `diagnosed_date` | ✅ [transform] — datetime → date |
+| `wustatus` | `status` | ✅ 100% (all "confirmed") |
+| `Resolved` | `is_resolved` | ✅ 100% (all 0 = unresolved) |
+| `encounterid` | `encounter_id` | ✅ 100% — standalone space, do not join to visits |
+| `specify` | `problem_qualifier` | ⚠️ 0.3% |
+| `problem_notes` | `notes` | ⚠️ 0.1% |
+| `onsetdate` | `onset_date` | ❌ not in export (0%) |
+| `ProblemType` / `Risk` / `condition` | `problem_type` / `risk` / `condition` | ❌ not in export (0%) |
+
+</aside>
+
+---
+
+<aside>
 👨‍⚕️
 
 # Referring Providers *(Only for DMOps)*
@@ -632,18 +977,12 @@ Missing entirely: no files delivered in this export.
 <aside>
 🚷
 
-# Awaiting Data — Insurances, Prior Authorizations, Attachments, Medications, Immunizations, Problem List
+# Awaiting Data — Attachments & Immunizations
 
-None of these entities can be imported from the current export.
+The following entities still cannot be imported from the current export (Insurances, Prior Authorizations, Medications, and Problem List are now covered by the newly delivered files above).
 
-- **Insurances** — no insurance file. No payer, policy, subscriber, guarantor, or coverage columns anywhere. `MasterCaseExtraction.Insurance Carrier` is 0% filled.
-- **Prior Authorizations** — no prior auth file. `MasterCaseExtraction.Prior Authorization ID` is 0% filled.
-- **Attachments / Chart Notes** — no document/attachment files delivered; chart note job cannot run.
-- **Medications** — no medications file delivered.
-- **Immunizations** — no immunizations file delivered.
-- **Problem List (ICD-10)** — no problem list / diagnosis file delivered.
-
-Required columns absent from all current exports: insurance payer & policy fields, prior auth number/visits, attachment files + naming, medication name/dose/frequency, immunization CVX/date, and ICD-10 problem codes.
+- **Attachments / Chart Notes** — no document/attachment files delivered; the chart note job cannot run. Required: the attachment files themselves + naming convention + patient linkage.
+- **Immunizations** — no immunizations file delivered. Required: vaccine (CVX) code, administration date, and patient linkage.
 
 </aside>
 
@@ -665,19 +1004,24 @@ The `MasterCaseExtraction.csv` file has **no status/active/archived column of an
 
 ---
 
-**2. Missing insurance & prior auth data**
+**2. Prior auth — Option A vs Option B + Go-Live Date**
 
-There is no insurance file, and the case file's `Insurance Carrier`, `Claim Number`, and `Prior Authorization ID` columns are 0% filled. Insurances and prior authorizations cannot be built at all.
+`AuthExtraction.csv` provides both `visits_authorized` and `visits_remaining` (both 100% filled), and 1,904 of 6,343 rows have the two values equal. We need to know which visit model to import and how to link auths to appointments — and Option B requires a Go-Live Date to define the future-appointment cutoff.
 
-**Ask:** Will you provide a separate insurance and prior-authorization export, or are those entities out of scope for this migration?
+| Option | Visits imported | Appointment linking |
+| --- | --- | --- |
+| A | `visits_authorized` (total) | link ALL appointments |
+| B | `visits_remaining` | link only FUTURE appointments (post-GLD) |
+
+**Ask:** Do we import total visits and link all appointments (Option A) or remaining visits and link only post-Go-Live appointments (Option B) — and what is the Go-Live Date?
 
 ---
 
-**3. Guarantor & emergency contact (patients)**
+**3. Problem List — ICD-10 descriptions**
 
-No guarantor or emergency-contact columns exist in any file. If the target marks these required, the build is blocked for those fields.
+`ProblemList.csv` has `icd10_code` 100% filled (570 distinct codes, e.g. `G95.0`, `M54.16`) but `diagnosis_name` is 0% filled. The problems have codes but no human-readable descriptions.
 
-**Ask:** Can you supply guarantor and emergency-contact data separately, or confirm these are not required?
+**Ask:** Should we populate problem descriptions from a standard ICD-10 code→description lookup, or will you provide the diagnosis names?
 
 ---
 
@@ -696,16 +1040,17 @@ Referring providers appear only as free-text names on 204 of 6,424 appointments 
 
 ---
 
-**5. Orphan case patients**
+**5. Orphan patients across files**
 
-Two cases reference patient IDs that don't exist in the patient file:
+Several records reference patient IDs that don't exist in `PatientExtraction.csv`:
 
-```
-patient_id 15278 — Faulkner, Desiree — case 5
-patient_id 17712 — Vermeille, Paulson — case 13
-```
+| File | Orphan patients |
+| --- | --- |
+| MasterCaseExtraction.csv | 2 (`15278` Faulkner, Desiree — case 5; `17712` Vermeille, Paulson — case 13) |
+| InsuranceExtraction.csv | 14 |
+| MedicationsExtraction.csv | 2 |
 
-**Ask:** Can you re-export these two patients, or should we drop their cases?
+**Ask:** Can you re-export the missing patients, or should we drop the orphaned case / insurance / medication rows?
 
 ---
 
@@ -767,19 +1112,60 @@ Appointments carry no case link. Only 40 cases exist versus 1,151 patients with 
 
 ---
 
+**12. Prior auth — referrals vs true authorizations**
+
+Of 6,343 auth rows, 392 have a blank `authorization_number` and 2,432 carry non-auth text — these are referrals / visit-limits, not real prior auths.
+
+| Value | Count |
+| --- | --- |
+| `no auth req` | 636 |
+| `REF REQ` | 367 |
+| `NO AUTH REQ` | 300 |
+| `no auth required` | 174 |
+| `Ref request` | 150 |
+| *(outgoing referrals, `incoming_or_outgoing = O`)* | 1,427 |
+
+**Ask:** Should these referral / "no auth required" rows import as referrals/visit-limits (separate from prior auths), or be excluded entirely?
+
+---
+
+**13. Insurance — active vs terminated coverage**
+
+`Insurance priority` includes 569 `Terminated` and 51 `Undefined` rows alongside active Primary (1,308) / Secondary (357) / Tertiary (7). 565 patients carry more than one policy (up to 12).
+
+**Ask:** Should we import terminated/undefined policies as historical coverage, or only active Primary/Secondary/Tertiary?
+
+---
+
+**14. Medications — inactive-only history**
+
+Every one of the 4,028 medication rows has `status = Inactive`; there are no active medications, and the set is opioid-heavy from a single prescriber.
+
+**Ask:** Confirm we should import these as historical (inactive) medications.
+
+---
+
 ## Tier 3 — 🟢 Quick Confirms
 
 ---
 
-**12. Join-key alias**
+**15. Join-key alias**
 
-Allergies and Vitals name the patient key `ehr_patient_id`; Patients, Appointments, and Cases use `patient_id_from_site_ehr`. We plan to treat them as the same identifier.
+The patient key is named three ways: `patient_id_from_site_ehr` (Patients/Appointments/Cases/Medications), `ehr_patient_id` (Allergies/Vitals/Auth/Insurance), and `patientid` (ProblemList). We plan to treat all three as the same identifier.
 
-**Ask:** Confirm `ehr_patient_id` and `patient_id_from_site_ehr` are the same patient identifier.
+**Ask:** Confirm these three column names all refer to the same patient identifier.
 
 ---
 
-**13. Allergen vs symptom rows**
+**16. Insurance subscriber name defaulting**
+
+`Policy Holder First/Last Name` is 0% filled, but relationship code `1` (self) covers 2,287 of 2,292 policies. We plan to default the subscriber name to the patient for self policies.
+
+**Ask:** Confirm we can default subscriber name = patient for self (code 1) policies.
+
+---
+
+**17. Allergen vs symptom rows**
 
 `allergen_name` mixes true allergens (Sulfur, Plavix) with symptoms ("shortness of breath", "anaphylaxis", "rash").
 
@@ -787,15 +1173,15 @@ Allergies and Vitals name the patient key `ehr_patient_id`; Patients, Appointmen
 
 ---
 
-**14. Gender / state / country normalization**
+**18. Gender / state / country normalization**
 
-We will normalize gender to {female, male, unknown}, uppercase state (fl/Fl/Florida → FL), and country (US) on import.
+We will normalize gender to {female, male, unknown}, uppercase state (fl/Fl/Florida → FL), and country (US) on import — across Patients and Insurance/Guarantor blocks.
 
 **Ask:** Confirm we can normalize casing/variants as described.
 
 ---
 
-**15. Junk `preferred_name`**
+**19. Junk `preferred_name`**
 
 `preferred_name` is 0.1% filled and the values are addresses/account numbers, not names.
 
@@ -803,9 +1189,9 @@ We will normalize gender to {female, male, unknown}, uppercase state (fl/Fl/Flor
 
 ---
 
-**16. Tab-delimited files**
+**20. Tab-delimited files**
 
-All five `.csv` files are actually tab-delimited.
+All nine `.csv` files are actually tab-delimited.
 
 **Ask:** Confirm the exports are always tab-delimited so we parse them correctly.
 
@@ -813,4 +1199,4 @@ All five `.csv` files are actually tab-delimited.
 
 ## **Open with this**
 
-> *"Your patient, appointment, case, allergy, and vitals exports are mapped. We need decisions on case active/archived status, whether insurance/prior-auth/guarantor data is coming, the referring-provider NPI roster, and two orphan case patients — then a few sign-offs on patient scope, Default Case creation, blank statuses, and weight/BMI usability."*
+> *"Your patient, appointment, case, insurance, prior-auth, medication, problem-list, allergy, and vitals exports are all mapped. We need decisions on case active/archived status, the prior-auth Option A vs B model plus your Go-Live Date, ICD-10 problem descriptions, the referring-provider NPI roster, emergency-contact data, and the orphan patients — then a few sign-offs on patient scope, Default Case creation, referral-vs-auth handling, and active-vs-terminated insurance."*
